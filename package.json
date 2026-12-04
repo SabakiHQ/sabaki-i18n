@@ -11,7 +11,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/SabakiHQ/i18n.git"
+    "url": "git+https://github.com/SabakiHQ/sabaki-i18n.git"
   },
   "keywords": [
     "sabaki",
@@ -21,9 +21,9 @@
   "author": "Yichuan Shen",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/SabakiHQ/i18n/issues"
+    "url": "https://github.com/SabakiHQ/sabaki-i18n/issues"
   },
-  "homepage": "https://github.com/SabakiHQ/i18n#readme",
+  "homepage": "https://github.com/SabakiHQ/sabaki-i18n#readme",
   "prettier": {
     "semi": false,
     "singleQuote": true,
