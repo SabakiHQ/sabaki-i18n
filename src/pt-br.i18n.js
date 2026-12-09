@@ -249,8 +249,8 @@ module.exports = {
   },
   'menu.comment': {
     'Clear Annotations': '&Limpar anotações',
-    'Good for Black': '&Boa para as Pretras',
-    'Unclear Position': null,
+    'Good for Black': '&Boa para as Pretas',
+    'Unclear Position': '&Posição Pouco Clara',
     'Even Position': '&Posição Justa para Ambos',
     'Good for White': '&Bom para as Brancas',
     'Good Move': '&Boa jogada',
@@ -258,7 +258,6 @@ module.exports = {
     'Doubtful Move': '&Movimento Duvidoso',
     'Bad Move': '&Mal Movimento',
     'Hotspot': '&Ponto de acesso',
-    /* unused */ 'Unclear position': '&Posição Pouco Clara',
   },
   'menu.variation': {
     'Add Variation': '&Adicionar variação',
