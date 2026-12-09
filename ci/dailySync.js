@@ -15,7 +15,7 @@ if (!package.version.startsWith(sabakiPackage.version)) {
 
 writeFileSync(
   path.resolve(__dirname, '../package.json'),
-  JSON.stringify(package, null, '  ')
+  JSON.stringify(package, null, '  '),
 )
 
 // Sync stats
@@ -25,8 +25,8 @@ for (let filename of globby.sync(['src/*.i18n.js', '!src/template.i18n.js'])) {
     'npx',
     ['dolm', 'stats', path.resolve(__dirname, '..', filename)],
     {
-      cwd: path.resolve(__dirname, '../.tmp/Sabaki')
-    }
+      cwd: path.resolve(__dirname, '../.tmp/Sabaki'),
+    },
   )
 
   let match = path.basename(filename).match(/^([^.]+)\.i18n\.js$/)
@@ -41,5 +41,5 @@ for (let filename of globby.sync(['src/*.i18n.js', '!src/template.i18n.js'])) {
 
 writeFileSync(
   path.resolve(__dirname, '../index.json'),
-  JSON.stringify(index, null, '  ')
+  JSON.stringify(index, null, '  '),
 )

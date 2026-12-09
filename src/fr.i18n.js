@@ -13,26 +13,27 @@ module.exports = {
     'Game Info': 'Propriétés de la Partie',
     'Manage Games…': 'Gestionnaire de Parties…',
     'Preferences…': 'Paramètres…',
-    'Quit': null
+    'Quit': null,
   },
   'updater': {
     'Download Update': 'Télécharger la Mise à Jour',
     'View Changelog': 'Voir les Modifications',
     'Not Now': 'Plus Tard',
-    '${appName} v${version} is available now.': p =>
+    '${appName} v${version} is available now.': (p) =>
       `${p.appName} v${p.version} est disponible.`,
     'OK': 'OK',
     'No updates available': 'Pas de mise à jour disponible',
-    '${appName} v${version} is the latest version.': p =>
-      `${p.appName} v${p.version} est la dernière version.`
+    '${appName} v${version} is the latest version.': (p) =>
+      `${p.appName} v${p.version} est la dernière version.`,
   },
   'exception': {
-    '${appName} v${version}': p => `${p.appName} v${p.version}`,
-    'Something weird happened. ${appName} will shut itself down. If possible, please report this on ${appName}’s repository on GitHub.': p =>
-      [
-        `Quelque chose d’innhabituel s’est produit. ${p.appName} va se fermer.`,
-        `Si possible, veuillez signalerer ceci sur le dépôt GitHub de ${p.appName}.`
-      ].join(' ')
+    '${appName} v${version}': (p) => `${p.appName} v${p.version}`,
+    'Something weird happened. ${appName} will shut itself down. If possible, please report this on ${appName}’s repository on GitHub.':
+      (p) =>
+        [
+          `Quelque chose d’innhabituel s’est produit. ${p.appName} va se fermer.`,
+          `Si possible, veuillez signalerer ceci sur le dépôt GitHub de ${p.appName}.`,
+        ].join(' '),
   },
   'menu.play': {
     'Play': 'Jouer',
@@ -42,7 +43,7 @@ module.exports = {
     'Pass': 'Passer',
     'Resign': 'Abandonner',
     'Estimate': 'Estimation',
-    'Score': 'Score'
+    'Score': 'Score',
   },
   'menu.edit': {
     'Edit': 'Édition',
@@ -69,7 +70,7 @@ module.exports = {
     'Remove Node': 'Supprimer le Noeud',
     'Remove Other Variations': 'Supprimer les Autres Variations',
     'Annotate': 'Annoter',
-    'Add/View Comment': 'Ajouter/Voir le Commentaire'
+    'Add/View Comment': 'Ajouter/Voir le Commentaire',
   },
   'menu.find': {
     'Find': 'Recherche',
@@ -78,7 +79,7 @@ module.exports = {
     'Find Previous': 'Trouver le Précédent',
     'Toggle Hotspot': 'Ajouter un Signet',
     'Jump to Next Hotspot': 'Aller au Signet Suivant',
-    'Jump to Previous Hotspot': 'Aller au Signet Précédent'
+    'Jump to Previous Hotspot': 'Aller au Signet Précédent',
   },
   'menu.navigation': {
     'Navigation': 'Navigation',
@@ -96,7 +97,7 @@ module.exports = {
     'Go to Move Number': 'Aller au Coup Numéro',
     'Enter a move number to go to': 'Entrer un numéro de coup',
     'Go to Next Game': 'Aller à la Partie Suivante',
-    'Go to Previous Game': 'Aller à la Partie Précédente'
+    'Go to Previous Game': 'Aller à la Partie Précédente',
   },
   'menu.engines': {
     'Engines': 'Moteurs de Jeu',
@@ -111,7 +112,7 @@ module.exports = {
       'Veuillez d’abord assigner un moteur au joueur.',
     '(Unnamed Engine)': '(Moteur Sans Nom)',
     'Manage Engines…': 'Gérer les Moteurs…',
-    'Clear Console': 'Effacer la Console'
+    'Clear Console': 'Effacer la Console',
   },
   'menu.tools': {
     'Tools': 'Outils',
@@ -124,7 +125,7 @@ module.exports = {
     'Flip Horizontally': 'Symétrie Axe Vertical',
     'Flip Vertically': 'Symétrie Axe Horizontal',
     'Invert Colors': 'Inversement des Couleurs',
-    'Reset': 'Réinitialiser'
+    'Reset': 'Réinitialiser',
   },
   'menu.view': {
     'View': 'Affichage',
@@ -149,14 +150,14 @@ module.exports = {
     'Increase': 'Agrandir',
     'Decrease': 'Rétrécir',
     'Reset': 'Réinitialiser',
-    'Transform Board': 'Transformer le Goban'
+    'Transform Board': 'Transformer le Goban',
   },
   'menu.help': {
     'Help': 'Aide',
-    '${appName} v${version}': p => `${p.appName} v${p.version}`,
+    '${appName} v${version}': (p) => `${p.appName} v${p.version}`,
     'Check for Updates': 'Vérifier les Mises à Jours',
     'GitHub Repository': 'Dépôt GitHub',
-    'Report Issue': 'Signaler un Problème'
+    'Report Issue': 'Signaler un Problème',
   },
   'menu.developer': {
     'Developer': 'Développeur',
@@ -167,39 +168,39 @@ module.exports = {
       'Un fichier de langue est un fichier JavaScript et peut être utilisé pour exécuter du code arbitraire sur votre ordinateur.\n\nCela peut être extrêmement dangereux, il est donc recommandé de ne charger uniquement des fichiers de langue d’auteurs en qui vous avez confiance.',
     'I understand': 'J’ai compris',
     'JavaScript Files': 'Fichiers JavaScript',
-    'Unload Language File': 'Décharger le Fichier de Langue'
+    'Unload Language File': 'Décharger le Fichier de Langue',
   },
   'menu.macos': {
-    'Text': 'Texte'
+    'Text': 'Texte',
   },
   'App': {
     'Press Esc to exit full screen mode':
       'Appuyez sur la touche Esc pour quitter le mode plein écran',
     'Press Alt to show menu bar':
-      'Appuyez sur la touche Alt pour afficher la barre de menus'
+      'Appuyez sur la touche Alt pour afficher la barre de menus',
   },
   'ContentDisplay': {
-    'Jump to Move Number': 'Aller au Coup Numéro'
+    'Jump to Move Number': 'Aller au Coup Numéro',
   },
   'dialog': {
-    'OK': 'OK'
+    'OK': 'OK',
   },
   'EngineSyncer': {
     'GTP engines don’t support invalid board positions.':
       'Les moteurs GTP ne supportent pas les positions de goban non réglementaire.',
-    'GTP engines only support board sizes that don’t exceed ${length}.': p =>
+    'GTP engines only support board sizes that don’t exceed ${length}.': (p) =>
       `Les moteurs GTP supportent uniquement les goban qui n’excèdent pas ${p.length}.`,
     'Current board arrangement can’t be recreated on the GTP engine.':
       'La position de goban actuelle ne peut pas être recréée sur le moteur GTP.',
     'GTP engine can’t be synced to current state.':
-      'Le moteur GTP ne peut pas être synchronisé avec l’état actuel.'
+      'Le moteur GTP ne peut pas être synchronisé avec l’état actuel.',
   },
   'gtplogger': {
     'You have an invalid log folder for GTP console logging in your settings.\n\nPlease make sure the log directory is valid and writable, or disable GTP console logging.':
-      'Le dossier du journal de console GTP est invalide dans vos réglages.\n\nVeuillez vous assurer que le dossier du journal GTP est valide et modifiable, ou bien désactivez le journal de console GTP.'
+      'Le dossier du journal de console GTP est invalide dans vos réglages.\n\nVeuillez vous assurer que le dossier du journal GTP est valide et modifiable, ou bien désactivez le journal de console GTP.',
   },
   'sabaki.window': {
-    'Game ${gameNumber}': p => `Partie ${p.gameNumber}`
+    'Game ${gameNumber}': (p) => `Partie ${p.gameNumber}`,
   },
   'sabaki.file': {
     'All Files': 'Tous les Fichiers',
@@ -209,13 +210,14 @@ module.exports = {
     'Save': 'Sauvegarder',
     'Don’t Save': 'Ne pas Sauvegarder',
     'Cancel': 'Annuler',
-    'This file has been changed outside of ${appName}.\nDo you want to reload the file? Your changes will be lost.': p =>
-      [
-        `Ce fichier a été modifié en dehors de ${p.appName}.`,
-        'Voulez-vous recharger ce fichier? Vos modifications seront perdues.'
-      ].join('\n'),
+    'This file has been changed outside of ${appName}.\nDo you want to reload the file? Your changes will be lost.':
+      (p) =>
+        [
+          `Ce fichier a été modifié en dehors de ${p.appName}.`,
+          'Voulez-vous recharger ce fichier? Vos modifications seront perdues.',
+        ].join('\n'),
     'Reload': 'Recharger',
-    'Don’t Reload': 'Ne pas Recharger'
+    'Don’t Reload': 'Ne pas Recharger',
   },
   'sabaki.play': {
     'Edit Label': 'Éditer la Marque',
@@ -225,17 +227,17 @@ module.exports = {
     'Play Anyway': 'Jouer Quand Même',
     'Don’t Play': 'Ne pas Jouer',
     'You are about to play a suicide move.\nThis is invalid in some rulesets.':
-      'Vous êtes sur le point de jouer un coup suicide. Ce n’est pas valide selon certaines règles.'
+      'Vous êtes sur le point de jouer un coup suicide. Ce n’est pas valide selon certaines règles.',
   },
   'sabaki.engine': {
     'Connection Failed': 'La Connexion a Échoué',
-    '${engine} has failed to generate a move.': p =>
+    '${engine} has failed to generate a move.': (p) =>
       `${p.engine} a échoué a générer un coup.`,
-    '${engine} has resigned.': p => `${p.engine} a résigné.`,
+    '${engine} has resigned.': (p) => `${p.engine} a résigné.`,
     'Please attach one or more engines first.':
       'Veuillez d’abord attacher un moteur.',
     'The selected engine does not support analysis.':
-      'Le moteur choisi ne supporter pas l’analyse'
+      'Le moteur choisi ne supporter pas l’analyse',
   },
   'sabaki.node': {
     'Do you really want to remove this node?':
@@ -244,7 +246,7 @@ module.exports = {
     'Cancel': 'Annuler',
     'Do you really want to remove all other variations?':
       'Voulez-vous vraiment supprimer toutes les autres variations?',
-    'Remove Variations': 'Supprimer les Variations'
+    'Remove Variations': 'Supprimer les Variations',
   },
   'menu.comment': {
     'Clear Annotations': 'Effacer les Annotations',
@@ -256,12 +258,12 @@ module.exports = {
     'Interesting Move': 'Coup Intéressant',
     'Doubtful Move': 'Coup Douteux',
     'Bad Move': 'Mauvais Coup',
-    'Hotspot': 'Point Chaud'
+    'Hotspot': 'Point Chaud',
   },
   'menu.variation': {
     'Add Variation': 'Ajouter une Variation',
     'The root node cannot have sibling nodes.':
-      'La racine ne peut pas avoir de noeud alternatif.'
+      'La racine ne peut pas avoir de noeud alternatif.',
   },
   'menu.engineAction': {
     'Start': 'Démarrer',
@@ -272,10 +274,10 @@ module.exports = {
     'Set as Analyzer': 'Définir Comme Analyseur',
     'Set as Black Player': 'Définir Comme Joueur Noir',
     'Set as White Player': 'Définir Comme Joueur Blanc',
-    'Go to Engine': 'Aller au moteur'
+    'Go to Engine': 'Aller au moteur',
   },
   'AutoplayBar': {
-    'sec per move': 'secondes par coup'
+    'sec per move': 'secondes par coup',
   },
   'EditBar': {
     'Stone Tool': 'Outil Pierre',
@@ -286,16 +288,16 @@ module.exports = {
     'Line Tool': 'Outil Ligne',
     'Arrow Tool': 'Outil Flêche',
     'Label Tool': 'Outil Lettre',
-    'Number Tool': 'Outil Chiffre'
+    'Number Tool': 'Outil Chiffre',
   },
   'FindBar': {
     'Find': 'Rechercher',
     'Next': 'Suivant',
-    'Previous': 'Précédent'
+    'Previous': 'Précédent',
   },
   'GuessBar': {
     'Click on the board to guess the next move.':
-      'Cliquer sur le goban pour deviner le coup suivant.'
+      'Cliquer sur le goban pour deviner le coup suivant.',
   },
   'PlayBar': {
     'Pass': 'Passer',
@@ -311,20 +313,20 @@ module.exports = {
     'Change Player': 'Changer de Joueur',
     'White to play': 'À Blanc de Jouer',
     'Black to play': 'À Noir de Jouer',
-    'White': 'Blanc'
+    'White': 'Blanc',
   },
   'ScoringBar': {
     'Details': 'Détails',
     'Draw': 'Partie Nulle',
     'Please select dead stones.': 'Veuillez sélectionner les pierres mortes.',
-    'Toggle group status.': 'Changer l’état d’un groupe.'
+    'Toggle group status.': 'Changer l’état d’un groupe.',
   },
   'AdvancedPropertiesDrawer': {
     'Remove': 'Enlever',
     'Enter property name': 'Enter le nom de propriété',
     'This property has been blocked.': 'Cette propriété a été bloquée.',
     'Add': 'Ajouter',
-    'Close': 'Fermer'
+    'Close': 'Fermer',
   },
   'CleanMarkupDrawer': {
     'From Current Position': 'Pour la Position Actuelle',
@@ -342,7 +344,7 @@ module.exports = {
     'Hotspots markers': 'Marques de Point Chaud',
     'Winrate data': 'Données de probabilité de victoire',
     'Remove': 'Enlever',
-    'Close': 'Fermer'
+    'Close': 'Fermer',
   },
   'GameChooserDrawer': {
     'Black': 'Noir',
@@ -372,7 +374,7 @@ module.exports = {
     'Filter': 'Filtrer',
     'Add': 'Ajouter',
     'Sort By': 'Trier Par',
-    'Close': 'Fermer'
+    'Close': 'Fermer',
   },
   'InfoDrawer': {
     'Manual': 'Manuel',
@@ -396,13 +398,13 @@ module.exports = {
     'Komi': 'Komi',
     'Handicap': 'Handicap',
     'No stones': 'Aucune Pierre',
-    '${stones} stones': p => `${p.stones} Pierres`,
+    '${stones} stones': (p) => `${p.stones} Pierres`,
     'Board Size': 'Taille de Goban',
     'OK': 'OK',
-    'Cancel': 'Annuler'
+    'Cancel': 'Annuler',
   },
   'PreferencesDrawer': {
-    'Please restart ${appName} to apply your language setting.': p =>
+    'Please restart ${appName} to apply your language setting.': (p) =>
       `Veuillez redémarrer ${p.appName} pour appliquer votre réglage de langue.`,
     'Enable hardware acceleration if possible':
       'Activer l’accélération matérielle si possible',
@@ -453,7 +455,7 @@ module.exports = {
     'Default': 'Défaut',
     'Install Theme…': 'Installer le Thème…',
     'Get more themes…': 'Obtenir plus de thèmes',
-    'by ${author}': p => `par ${p.author}`,
+    'by ${author}': (p) => `par ${p.author}`,
     'Homepage': 'Page d’accueil',
     'All Files': 'Tous les Fichiers',
     'Remove': 'Supprimer',
@@ -467,7 +469,7 @@ module.exports = {
     'General': 'Général',
     'Themes': 'Thèmes',
     'Engines': 'Moteurs',
-    'Close': 'Fermer'
+    'Close': 'Fermer',
   },
   'ScoreDrawer': {
     'Black': 'Noir',
@@ -482,11 +484,11 @@ module.exports = {
     'Total': 'Total',
     'Result:': 'Résultat',
     'Update Result': 'Mettre à Jour le Résultat',
-    'Close': 'Fermer'
+    'Close': 'Fermer',
   },
   'CommentBox': {
-    'Result: ${result}': p => `Résultat: ${p.result}`,
-    '${a}-${b} Point': p => `Point ${p.a}-${p.b}`,
+    'Result: ${result}': (p) => `Résultat: ${p.result}`,
+    '${a}-${b} Point': (p) => `Point ${p.a}-${p.b}`,
     'View article on Sensei’s Library': 'Voir l’article sur Sensei’s Library',
     'Bad move': 'Mauvais oup',
     'Very bad move': 'Très mauvais coup',
@@ -506,7 +508,7 @@ module.exports = {
     'Very unclear position': 'Position très incertaine',
     'Edit': 'Modifier',
     'Title': 'Titre',
-    'Comment': 'Commentaire'
+    'Comment': 'Commentaire',
   },
   'PeerList': {
     'Running': 'En Marche',
@@ -516,20 +518,20 @@ module.exports = {
     'Plays as White': 'Joue pour Blanc',
     'Attach Engine…': 'Attacher le Moteur…',
     'Start Engine vs. Engine Game': 'Lancer une Partie Moteur Contre Moteur',
-    'Stop Engine vs. Engine Game': 'Arrêter la Partie Moteur Contre Moteur'
+    'Stop Engine vs. Engine Game': 'Arrêter la Partie Moteur Contre Moteur',
   },
   'WinrateGraph': {
     'Black': 'Noir',
     'White': 'Blanc',
     'Black Winrate:': 'Probabilité de Victoire de Noir',
-    'White Winrate:': 'Probabilité de Victoire de Blanc'
+    'White Winrate:': 'Probabilité de Victoire de Blanc',
   },
   'fileformats': {
     'Tygem GIB': 'Tygem GIB',
     'Game Records': 'Game Records',
     'wBaduk NGF': 'wBaduk NGF',
     'Smart Game Format': 'Smart Game Format',
-    'PandaNET UGF': null
+    'PandaNET UGF': null,
   },
   'boardmatcher': {
     'Low Chinese Opening': 'Fuseki Chinois Bas',
@@ -589,6 +591,6 @@ module.exports = {
     'Fill': 'Rempli',
     'Connect': 'Connecte',
     'Tengen': 'Tengen',
-    'Hoshi': 'Point Étoile'
-  }
+    'Hoshi': 'Point Étoile',
+  },
 }

@@ -7,5 +7,5 @@ version[1] = +version[1] + 1
 
 spawnSync(process.platform === 'win32' ? 'npm.cmd' : 'npm', [
   'version',
-  version.join('-')
+  version.join('-'),
 ])

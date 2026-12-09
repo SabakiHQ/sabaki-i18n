@@ -14,17 +14,17 @@ for (let locale of Object.keys(index).sort()) {
     `\`${locale}.i18n.js\``,
     entry.stats == null || entry.stats.progress == null
       ? '-'
-      : Math.floor(entry.stats.progress * 100) + '%'
+      : Math.floor(entry.stats.progress * 100) + '%',
   ])
 }
 
 let renderedProgressTable = progressTable
-  .map(row => '| ' + row.join(' | ') + ' |')
+  .map((row) => '| ' + row.join(' | ') + ' |')
   .join('\n')
 
 readme = readme.replace(
   /(<!-- begin-progress-table -->)([^]*?)(<!-- end-progress-table -->)/g,
-  `$1\n${renderedProgressTable}\n$3`
+  `$1\n${renderedProgressTable}\n$3`,
 )
 
 writeFileSync(readmeFilename, readme)

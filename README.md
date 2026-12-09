@@ -35,9 +35,9 @@ determines the component of Sabaki the string belongs to:
 ```js
 module.exports = {
   '<context>': {
-    '<English string to be translated>': '<translation>'
+    '<English string to be translated>': '<translation>',
     // ...
-  }
+  },
   // ...
 }
 ```

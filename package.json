@@ -6,6 +6,7 @@
   "scripts": {
     "test": "node ./ci/test.js",
     "format": "prettier \"**/*.{js,json,md}\" --write",
+    "format-check": "prettier \"**/*.{js,json,md}\" --check",
     "update-readme": "node ./ci/updateReadme.js",
     "bump": "node ./ci/bumpVersion.js"
   },

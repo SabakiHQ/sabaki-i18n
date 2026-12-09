@@ -13,7 +13,7 @@ module.exports = {
     'Game Info': null,
     'Manage Games…': null,
     'Preferences…': null,
-    'Quit': null
+    'Quit': null,
   },
   'updater': {
     'Download Update': null,
@@ -22,11 +22,12 @@ module.exports = {
     '${appName} v${version} is available now.': null,
     'OK': null,
     'No updates available': null,
-    '${appName} v${version} is the latest version.': null
+    '${appName} v${version} is the latest version.': null,
   },
   'exception': {
     '${appName} v${version}': null,
-    'Something weird happened. ${appName} will shut itself down. If possible, please report this on ${appName}’s repository on GitHub.': null
+    'Something weird happened. ${appName} will shut itself down. If possible, please report this on ${appName}’s repository on GitHub.':
+      null,
   },
   'menu.play': {
     'Play': null,
@@ -36,7 +37,7 @@ module.exports = {
     'Pass': null,
     'Resign': null,
     'Estimate': null,
-    'Score': null
+    'Score': null,
   },
   'menu.edit': {
     'Edit': null,
@@ -63,7 +64,7 @@ module.exports = {
     'Remove Node': null,
     'Remove Other Variations': null,
     'Annotate': null,
-    'Add/View Comment': null
+    'Add/View Comment': null,
   },
   'menu.find': {
     'Find': null,
@@ -72,7 +73,7 @@ module.exports = {
     'Find Previous': null,
     'Toggle Hotspot': null,
     'Jump to Next Hotspot': null,
-    'Jump to Previous Hotspot': null
+    'Jump to Previous Hotspot': null,
   },
   'menu.navigation': {
     'Navigation': null,
@@ -90,7 +91,7 @@ module.exports = {
     'Go to Move Number': null,
     'Enter a move number to go to': null,
     'Go to Next Game': null,
-    'Go to Previous Game': null
+    'Go to Previous Game': null,
   },
   'menu.engines': {
     'Engines': null,
@@ -103,7 +104,7 @@ module.exports = {
     'Please assign an engine to the player first.': null,
     '(Unnamed Engine)': null,
     'Manage Engines…': null,
-    'Clear Console': null
+    'Clear Console': null,
   },
   'menu.tools': {
     'Tools': null,
@@ -116,7 +117,7 @@ module.exports = {
     'Flip Horizontally': null,
     'Flip Vertically': null,
     'Invert Colors': null,
-    'Reset': null
+    'Reset': null,
   },
   'menu.view': {
     'View': null,
@@ -141,49 +142,51 @@ module.exports = {
     'Increase': null,
     'Decrease': null,
     'Reset': null,
-    'Transform Board': null
+    'Transform Board': null,
   },
   'menu.help': {
     'Help': null,
     '${appName} v${version}': null,
     'Check for Updates': null,
     'GitHub Repository': null,
-    'Report Issue': null
+    'Report Issue': null,
   },
   'menu.developer': {
     'Developer': null,
     'Open Settings Folder': null,
     'Toggle Developer Tools': null,
     'Load Language File…': null,
-    'A language file is basically a JavaScript file and can be used to execute arbitrary code on your computer.\n\nIt can be extremely dangerous, so it is recommended to only load language files from authors you trust.': null,
+    'A language file is basically a JavaScript file and can be used to execute arbitrary code on your computer.\n\nIt can be extremely dangerous, so it is recommended to only load language files from authors you trust.':
+      null,
     'I understand': null,
     'JavaScript Files': null,
-    'Unload Language File': null
+    'Unload Language File': null,
   },
   'menu.macos': {
-    'Text': null
+    'Text': null,
   },
   'App': {
     'Press Esc to exit full screen mode': null,
-    'Press Alt to show menu bar': null
+    'Press Alt to show menu bar': null,
   },
   'ContentDisplay': {
-    'Jump to Move Number': null
+    'Jump to Move Number': null,
   },
   'dialog': {
-    'OK': null
+    'OK': null,
   },
   'EngineSyncer': {
     'GTP engines don’t support invalid board positions.': null,
     'GTP engines only support board sizes that don’t exceed ${length}.': null,
     'Current board arrangement can’t be recreated on the GTP engine.': null,
-    'GTP engine can’t be synced to current state.': null
+    'GTP engine can’t be synced to current state.': null,
   },
   'gtplogger': {
-    'You have an invalid log folder for GTP console logging in your settings.\n\nPlease make sure the log directory is valid and writable, or disable GTP console logging.': null
+    'You have an invalid log folder for GTP console logging in your settings.\n\nPlease make sure the log directory is valid and writable, or disable GTP console logging.':
+      null,
   },
   'sabaki.window': {
-    'Game ${gameNumber}': null
+    'Game ${gameNumber}': null,
   },
   'sabaki.file': {
     'All Files': null,
@@ -192,31 +195,34 @@ module.exports = {
     'Save': null,
     'Don’t Save': null,
     'Cancel': null,
-    'This file has been changed outside of ${appName}.\nDo you want to reload the file? Your changes will be lost.': null,
+    'This file has been changed outside of ${appName}.\nDo you want to reload the file? Your changes will be lost.':
+      null,
     'Reload': null,
-    'Don’t Reload': null
+    'Don’t Reload': null,
   },
   'sabaki.play': {
     'Edit Label': null,
     'Enter label text': null,
-    'You are about to play a move which repeats a previous board position.\nThis is invalid in some rulesets.': null,
+    'You are about to play a move which repeats a previous board position.\nThis is invalid in some rulesets.':
+      null,
     'Play Anyway': null,
     'Don’t Play': null,
-    'You are about to play a suicide move.\nThis is invalid in some rulesets.': null
+    'You are about to play a suicide move.\nThis is invalid in some rulesets.':
+      null,
   },
   'sabaki.engine': {
     'Connection Failed': null,
     '${engine} has failed to generate a move.': null,
     '${engine} has resigned.': null,
     'Please attach one or more engines first.': null,
-    'The selected engine does not support analysis.': null
+    'The selected engine does not support analysis.': null,
   },
   'sabaki.node': {
     'Do you really want to remove this node?': null,
     'Remove Node': null,
     'Cancel': null,
     'Do you really want to remove all other variations?': null,
-    'Remove Variations': null
+    'Remove Variations': null,
   },
   'menu.comment': {
     'Clear Annotations': null,
@@ -228,11 +234,11 @@ module.exports = {
     'Interesting Move': null,
     'Doubtful Move': null,
     'Bad Move': null,
-    'Hotspot': null
+    'Hotspot': null,
   },
   'menu.variation': {
     'Add Variation': null,
-    'The root node cannot have sibling nodes.': null
+    'The root node cannot have sibling nodes.': null,
   },
   'menu.engineAction': {
     'Start': null,
@@ -243,10 +249,10 @@ module.exports = {
     'Set as Analyzer': null,
     'Set as Black Player': null,
     'Set as White Player': null,
-    'Go to Engine': null
+    'Go to Engine': null,
   },
   'AutoplayBar': {
-    'sec per move': null
+    'sec per move': null,
   },
   'EditBar': {
     'Stone Tool': null,
@@ -257,15 +263,15 @@ module.exports = {
     'Line Tool': null,
     'Arrow Tool': null,
     'Label Tool': null,
-    'Number Tool': null
+    'Number Tool': null,
   },
   'FindBar': {
     'Find': null,
     'Next': null,
-    'Previous': null
+    'Previous': null,
   },
   'GuessBar': {
-    'Click on the board to guess the next move.': null
+    'Click on the board to guess the next move.': null,
   },
   'PlayBar': {
     'Pass': null,
@@ -281,20 +287,20 @@ module.exports = {
     'Change Player': null,
     'White to play': null,
     'Black to play': null,
-    'White': null
+    'White': null,
   },
   'ScoringBar': {
     'Details': null,
     'Draw': null,
     'Please select dead stones.': null,
-    'Toggle group status.': null
+    'Toggle group status.': null,
   },
   'AdvancedPropertiesDrawer': {
     'Remove': null,
     'Enter property name': null,
     'This property has been blocked.': null,
     'Add': null,
-    'Close': null
+    'Close': null,
   },
   'CleanMarkupDrawer': {
     'From Current Position': null,
@@ -312,7 +318,7 @@ module.exports = {
     'Hotspots markers': null,
     'Winrate data': null,
     'Remove': null,
-    'Close': null
+    'Close': null,
   },
   'GameChooserDrawer': {
     'Black': null,
@@ -340,7 +346,7 @@ module.exports = {
     'Filter': null,
     'Add': null,
     'Sort By': null,
-    'Close': null
+    'Close': null,
   },
   'InfoDrawer': {
     'Manual': null,
@@ -367,7 +373,7 @@ module.exports = {
     '${stones} stones': null,
     'Board Size': null,
     'OK': null,
-    'Cancel': null
+    'Cancel': null,
   },
   'PreferencesDrawer': {
     'Please restart ${appName} to apply your language setting.': null,
@@ -425,7 +431,7 @@ module.exports = {
     'General': null,
     'Themes': null,
     'Engines': null,
-    'Close': null
+    'Close': null,
   },
   'ScoreDrawer': {
     'Black': null,
@@ -440,7 +446,7 @@ module.exports = {
     'Total': null,
     'Result:': null,
     'Update Result': null,
-    'Close': null
+    'Close': null,
   },
   'CommentBox': {
     'Result: ${result}': null,
@@ -464,7 +470,7 @@ module.exports = {
     'Very unclear position': null,
     'Edit': null,
     'Title': null,
-    'Comment': null
+    'Comment': null,
   },
   'PeerList': {
     'Running': null,
@@ -474,20 +480,20 @@ module.exports = {
     'Plays as White': null,
     'Attach Engine…': null,
     'Start Engine vs. Engine Game': null,
-    'Stop Engine vs. Engine Game': null
+    'Stop Engine vs. Engine Game': null,
   },
   'WinrateGraph': {
     'Black': null,
     'White': null,
     'Black Winrate:': null,
-    'White Winrate:': null
+    'White Winrate:': null,
   },
   'fileformats': {
     'Tygem GIB': null,
     'Game Records': null,
     'wBaduk NGF': null,
     'Smart Game Format': null,
-    'PandaNET UGF': null
+    'PandaNET UGF': null,
   },
   'boardmatcher': {
     'Low Chinese Opening': null,
@@ -547,6 +553,6 @@ module.exports = {
     'Fill': null,
     'Connect': null,
     'Tengen': null,
-    'Hoshi': null
-  }
+    'Hoshi': null,
+  },
 }

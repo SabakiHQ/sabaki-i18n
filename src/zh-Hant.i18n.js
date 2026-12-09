@@ -13,26 +13,27 @@ module.exports = {
     'Game Info': '對局資訊',
     'Manage Games…': '對局管理...',
     'Preferences…': '偏好設定...',
-    'Quit': '離開'
+    'Quit': '離開',
   },
   'updater': {
     'Download Update': '下載更新',
     'View Changelog': '查看更新日誌',
     'Not Now': '現在不要',
-    '${appName} v${version} is available now.': p =>
+    '${appName} v${version} is available now.': (p) =>
       `新版本 ${p.appName} v${p.version} 可更新。`,
     'OK': '好',
     'No updates available': '沒有新版本',
-    '${appName} v${version} is the latest version.': p =>
-      `${p.appName} v${p.version} 已是最新版本。`
+    '${appName} v${version} is the latest version.': (p) =>
+      `${p.appName} v${p.version} 已是最新版本。`,
   },
   'exception': {
-    '${appName} v${version}': p => `${p.appName} v${p.version}`,
-    'Something weird happened. ${appName} will shut itself down. If possible, please report this on ${appName}’s repository on GitHub.': p =>
-      [
-        `${p.appName} 遇到了一個問題需要關閉`,
-        `您可以在 ${p.appName} 的 GitHub 主頁上回報此問題`
-      ].join(' ')
+    '${appName} v${version}': (p) => `${p.appName} v${p.version}`,
+    'Something weird happened. ${appName} will shut itself down. If possible, please report this on ${appName}’s repository on GitHub.':
+      (p) =>
+        [
+          `${p.appName} 遇到了一個問題需要關閉`,
+          `您可以在 ${p.appName} 的 GitHub 主頁上回報此問題`,
+        ].join(' '),
   },
   'menu.play': {
     'Play': '對局',
@@ -42,7 +43,7 @@ module.exports = {
     'Pass': '虛手',
     'Resign': '認輸',
     'Estimate': '形勢判斷',
-    'Score': '計算勝負'
+    'Score': '計算勝負',
   },
   'menu.edit': {
     'Edit': '編輯',
@@ -69,7 +70,7 @@ module.exports = {
     'Remove Node': '刪除節點',
     'Remove Other Variations': '刪除其他變化',
     'Annotate': '評註',
-    'Add/View Comment': '新增/檢視註釋'
+    'Add/View Comment': '新增/檢視註釋',
   },
   'menu.find': {
     'Find': '尋找',
@@ -78,7 +79,7 @@ module.exports = {
     'Find Previous': '上一個',
     'Toggle Hotspot': '標記/取消焦點',
     'Jump to Next Hotspot': '跳轉到下一焦點',
-    'Jump to Previous Hotspot': '跳轉到上一焦點'
+    'Jump to Previous Hotspot': '跳轉到上一焦點',
   },
   'menu.navigation': {
     'Navigation': '導航',
@@ -96,7 +97,7 @@ module.exports = {
     'Go to Move Number': '第...手',
     'Enter a move number to go to': '請輸入手數',
     'Go to Next Game': '下一個對局',
-    'Go to Previous Game': '上一個對局'
+    'Go to Previous Game': '上一個對局',
   },
   'menu.engines': {
     'Engines': '引擎',
@@ -111,7 +112,7 @@ module.exports = {
       '請先為當前玩家分配一個引擎',
     '(Unnamed Engine)': '(未命名的引擎)',
     'Manage Engines…': '管理引擎...',
-    'Clear Console': '清空'
+    'Clear Console': '清空',
   },
   'menu.tools': {
     'Tools': '工具',
@@ -124,7 +125,7 @@ module.exports = {
     'Flip Horizontally': '水平翻轉',
     'Flip Vertically': '垂直翻轉',
     'Invert Colors': '對調黑白',
-    'Reset': '重置'
+    'Reset': '重置',
   },
   'menu.view': {
     'View': '介面',
@@ -149,14 +150,14 @@ module.exports = {
     'Increase': '放大',
     'Decrease': '縮小',
     'Reset': '重置',
-    'Transform Board': '棋盤顯示'
+    'Transform Board': '棋盤顯示',
   },
   'menu.help': {
     'Help': '幫助',
-    '${appName} v${version}': p => `${p.appName} v${p.version}`,
+    '${appName} v${version}': (p) => `${p.appName} v${p.version}`,
     'Check for Updates': '檢查更新',
     'GitHub Repository': 'GitHub 主頁',
-    'Report Issue': '回報問題'
+    'Report Issue': '回報問題',
   },
   'menu.developer': {
     'Developer': '開發者',
@@ -167,37 +168,37 @@ module.exports = {
       '語言包基本上是一個JaveScript檔，可以在您的電腦上執行任何指令。所以請不要載入任何來源不可信的語言包檔案。',
     'I understand': '我瞭解',
     'JavaScript Files': 'JavaScript 文件',
-    'Unload Language File': '卸載語言包'
+    'Unload Language File': '卸載語言包',
   },
   'menu.macos': {
-    'Text': '文本'
+    'Text': '文本',
   },
   'App': {
     'Press Esc to exit full screen mode': '按 ESC 鍵退出全螢幕模式',
-    'Press Alt to show menu bar': '按 Alt 鍵顯示功能表列'
+    'Press Alt to show menu bar': '按 Alt 鍵顯示功能表列',
   },
   'ContentDisplay': {
-    'Jump to Move Number': '跳轉至手數'
+    'Jump to Move Number': '跳轉至手數',
   },
   'dialog': {
-    'OK': 'OK'
+    'OK': 'OK',
   },
   'EngineSyncer': {
     'GTP engines don’t support invalid board positions.':
       'GTP引擎不支援非法的棋盤座標點',
-    'GTP engines only support board sizes that don’t exceed ${length}.': p =>
+    'GTP engines only support board sizes that don’t exceed ${length}.': (p) =>
       `GTP引擎僅支援不超過 ${p.length} 的棋盤尺寸`,
     'Current board arrangement can’t be recreated on the GTP engine.':
       'GTP引擎載入當前棋盤狀態失敗',
     'GTP engine can’t be synced to current state.':
-      'GTP引擎與當前棋盤狀態同步失敗'
+      'GTP引擎與當前棋盤狀態同步失敗',
   },
   'gtplogger': {
     'You have an invalid log folder for GTP console logging in your settings.\n\nPlease make sure the log directory is valid and writable, or disable GTP console logging.':
-      '當前GTP引擎日誌檔目錄設置錯誤，請確保設置的引擎日誌檔目錄存在且具有寫入許可權，否則請關閉引擎日誌記錄。'
+      '當前GTP引擎日誌檔目錄設置錯誤，請確保設置的引擎日誌檔目錄存在且具有寫入許可權，否則請關閉引擎日誌記錄。',
   },
   'sabaki.window': {
-    'Game ${gameNumber}': p => `對局 ${p.gameNumber}`
+    'Game ${gameNumber}': (p) => `對局 ${p.gameNumber}`,
   },
   'sabaki.file': {
     'All Files': '全部檔案',
@@ -207,13 +208,14 @@ module.exports = {
     'Save': '儲存',
     'Don’t Save': '不儲存',
     'Cancel': '取消',
-    'This file has been changed outside of ${appName}.\nDo you want to reload the file? Your changes will be lost.': p =>
-      [
-        `該文件已被外部程式修改。`,
-        '是否重新載入該檔? 你當前所做的更改將會遺失。'
-      ].join('\n'),
+    'This file has been changed outside of ${appName}.\nDo you want to reload the file? Your changes will be lost.':
+      (p) =>
+        [
+          `該文件已被外部程式修改。`,
+          '是否重新載入該檔? 你當前所做的更改將會遺失。',
+        ].join('\n'),
     'Reload': '重新載入',
-    'Don’t Reload': '不重新載入'
+    'Don’t Reload': '不重新載入',
   },
   'sabaki.play': {
     'Edit Label': '編輯字母/文字',
@@ -223,16 +225,16 @@ module.exports = {
     'Play Anyway': '仍然下這一手',
     'Don’t Play': '取消',
     'You are about to play a suicide move.\nThis is invalid in some rulesets.':
-      '您的這一手是自殺，在許多圍棋規則中這是不允許的。'
+      '您的這一手是自殺，在許多圍棋規則中這是不允許的。',
   },
   'sabaki.engine': {
     'Connection Failed': '連接失敗',
-    '${engine} has failed to generate a move.': p =>
+    '${engine} has failed to generate a move.': (p) =>
       `${p.engine} 引擎生成下一手棋失敗。`,
-    '${engine} has resigned.': p => `${p.engine} 認輸了。`,
+    '${engine} has resigned.': (p) => `${p.engine} 認輸了。`,
     'Please attach one or more engines first.': '請先載入一個或多個引擎。',
     'The selected engine does not support analysis.':
-      '當前選擇的引擎不支援分析模式。'
+      '當前選擇的引擎不支援分析模式。',
   },
   'sabaki.node': {
     'Do you really want to remove this node?': '您確定要刪除該節點嗎？',
@@ -240,7 +242,7 @@ module.exports = {
     'Cancel': '取消',
     'Do you really want to remove all other variations?':
       '您確定要刪除所有其它變化嗎？',
-    'Remove Variations': '刪除變化'
+    'Remove Variations': '刪除變化',
   },
   'menu.comment': {
     'Clear Annotations': '清除評註',
@@ -252,11 +254,11 @@ module.exports = {
     'Interesting Move': '有趣的一手',
     'Doubtful Move': '問題手',
     'Bad Move': '臭棋',
-    'Hotspot': '焦點'
+    'Hotspot': '焦點',
   },
   'menu.variation': {
     'Add Variation': '新增變化',
-    'The root node cannot have sibling nodes.': '根節點不能有旁系分支節點'
+    'The root node cannot have sibling nodes.': '根節點不能有旁系分支節點',
   },
   'menu.engineAction': {
     'Start': '開始',
@@ -267,10 +269,10 @@ module.exports = {
     'Set as Analyzer': '設為分析器',
     'Set as Black Player': '持黑',
     'Set as White Player': '持白',
-    'Go to Engine': '轉到引擎控制台'
+    'Go to Engine': '轉到引擎控制台',
   },
   'AutoplayBar': {
-    'sec per move': '秒每步'
+    'sec per move': '秒每步',
   },
   'EditBar': {
     'Stone Tool': '棋子',
@@ -281,15 +283,15 @@ module.exports = {
     'Line Tool': '線',
     'Arrow Tool': '箭頭',
     'Label Tool': '字母',
-    'Number Tool': '數字'
+    'Number Tool': '數字',
   },
   'FindBar': {
     'Find': '尋找',
     'Next': '下一個',
-    'Previous': '上一個'
+    'Previous': '上一個',
   },
   'GuessBar': {
-    'Click on the board to guess the next move.': '點擊棋盤猜下一手。'
+    'Click on the board to guess the next move.': '點擊棋盤猜下一手。',
   },
   'PlayBar': {
     'Pass': '虛手',
@@ -305,20 +307,20 @@ module.exports = {
     'Change Player': '切換玩家（黑/白）',
     'White to play': '輪到白棋',
     'Black to play': '輪到黑棋',
-    'White': '白棋'
+    'White': '白棋',
   },
   'ScoringBar': {
     'Details': '查看詳細',
     'Draw': '平局',
     'Please select dead stones.': '請點擊設置活棋/死棋',
-    'Toggle group status.': '切換活棋/死棋狀態'
+    'Toggle group status.': '切換活棋/死棋狀態',
   },
   'AdvancedPropertiesDrawer': {
     'Remove': '移除',
     'Enter property name': '輸入屬性名稱',
     'This property has been blocked.': '該屬性已被阻止',
     'Add': '新增',
-    'Close': '關閉'
+    'Close': '關閉',
   },
   'CleanMarkupDrawer': {
     'From Current Position': '僅刪除當前節點的標記',
@@ -336,7 +338,7 @@ module.exports = {
     'Hotspots markers': '焦點',
     'Winrate data': '勝率',
     'Remove': '刪除',
-    'Close': '關閉'
+    'Close': '關閉',
   },
   'GameChooserDrawer': {
     'Black': '黑棋',
@@ -366,7 +368,7 @@ module.exports = {
     'Filter': '過濾',
     'Add': '添加',
     'Sort By': '排序',
-    'Close': '關閉'
+    'Close': '關閉',
   },
   'InfoDrawer': {
     'Manual': '手動',
@@ -390,13 +392,13 @@ module.exports = {
     'Komi': '貼目',
     'Handicap': '讓子',
     'No stones': '無',
-    '${stones} stones': p => `${p.stones} 子`,
+    '${stones} stones': (p) => `${p.stones} 子`,
     'Board Size': '棋盤尺寸',
     'OK': '確定',
-    'Cancel': '取消'
+    'Cancel': '取消',
   },
   'PreferencesDrawer': {
-    'Please restart ${appName} to apply your language setting.': p =>
+    'Please restart ${appName} to apply your language setting.': (p) =>
       `請重新啟動 ${p.appName} 以套用您的語言設定。`,
     'Enable hardware acceleration if possible': '硬體加速（若支援）',
     'Check for updates at startup': '啟動程式時檢查更新',
@@ -441,7 +443,7 @@ module.exports = {
     'Default': '預設',
     'Install Theme…': '安裝主題...',
     'Get more themes…': '獲取更多主題...',
-    'by ${author}': p => `作者：${p.author}`,
+    'by ${author}': (p) => `作者：${p.author}`,
     'Homepage': '主頁',
     'All Files': '所有檔案',
     'Remove': '刪除',
@@ -455,7 +457,7 @@ module.exports = {
     'Engines': '引擎',
     'Close': '關閉',
     /* unused */ 'Instantly play out analysis variations on board':
-      '分析模式下立即顯示完整變化'
+      '分析模式下立即顯示完整變化',
   },
   'ScoreDrawer': {
     'Black': '黑棋',
@@ -470,11 +472,11 @@ module.exports = {
     'Total': '總分數',
     'Result:': '對局結果',
     'Update Result': '更新對局結果',
-    'Close': '關閉'
+    'Close': '關閉',
   },
   'CommentBox': {
-    'Result: ${result}': p => `對局結果：${p.result}`,
-    '${a}-${b} Point': p => `${p.a}-${p.b}`,
+    'Result: ${result}': (p) => `對局結果：${p.result}`,
+    '${a}-${b} Point': (p) => `${p.a}-${p.b}`,
     'View article on Sensei’s Library': '在 Sensei’s Library 上查看文章',
     'Bad move': '臭棋',
     'Very bad move': '大臭棋',
@@ -494,7 +496,7 @@ module.exports = {
     'Very unclear position': '形勢特別不明朗',
     'Edit': '編輯',
     'Title': '註釋標題',
-    'Comment': '註釋'
+    'Comment': '註釋',
   },
   'PeerList': {
     'Running': '執行中',
@@ -504,20 +506,20 @@ module.exports = {
     'Plays as White': '執白',
     'Attach Engine…': '載入引擎...',
     'Start Engine vs. Engine Game': '開始引擎之間的對局',
-    'Stop Engine vs. Engine Game': '停止引擎之間的對局'
+    'Stop Engine vs. Engine Game': '停止引擎之間的對局',
   },
   'WinrateGraph': {
     'Black': '黑棋',
     'White': '白棋',
     'Black Winrate:': '黑棋勝率',
-    'White Winrate:': '白棋勝率'
+    'White Winrate:': '白棋勝率',
   },
   'fileformats': {
     'Tygem GIB': '弈城GIB',
     'Game Records': 'Game Records',
     'wBaduk NGF': 'wBaduk NGF',
     'Smart Game Format': 'Smart Game Format',
-    'PandaNET UGF': 'PandaNET UGF'
+    'PandaNET UGF': 'PandaNET UGF',
   },
   'boardmatcher': {
     'Low Chinese Opening': '低中國流',
@@ -577,6 +579,6 @@ module.exports = {
     'Fill': '填',
     'Connect': '粘',
     'Tengen': '天元',
-    'Hoshi': '星'
-  }
+    'Hoshi': '星',
+  },
 }

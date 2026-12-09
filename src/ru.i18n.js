@@ -13,26 +13,27 @@ module.exports = {
     'Game Info': 'Информация об игре',
     'Manage Games…': 'Управление играми',
     'Preferences…': 'Настройки',
-    'Quit': 'Выход'
+    'Quit': 'Выход',
   },
   'updater': {
     'Download Update': 'Скачать обновление',
     'View Changelog': 'Журнал изменений',
     'Not Now': 'Не сейчас',
-    '${appName} v${version} is available now.': p =>
+    '${appName} v${version} is available now.': (p) =>
       `${p.appName} ${p.version} уже доступна.`,
     'OK': 'OK',
     'No updates available': 'Нет обновлений',
-    '${appName} v${version} is the latest version.': p =>
-      `${p.appName} ${p.version} это последняя версия.`
+    '${appName} v${version} is the latest version.': (p) =>
+      `${p.appName} ${p.version} это последняя версия.`,
   },
   'exception': {
-    '${appName} v${version}': p => `${p.appName} ${p.version}`,
-    'Something weird happened. ${appName} will shut itself down. If possible, please report this on ${appName}’s repository on GitHub.': p =>
-      [
-        `Произошло что-то странное. ${p.appName} завершит работу.`,
-        `Если можете, сообщите об этом в репозитории ${p.appName} на GitHub.`
-      ].join(' ')
+    '${appName} v${version}': (p) => `${p.appName} ${p.version}`,
+    'Something weird happened. ${appName} will shut itself down. If possible, please report this on ${appName}’s repository on GitHub.':
+      (p) =>
+        [
+          `Произошло что-то странное. ${p.appName} завершит работу.`,
+          `Если можете, сообщите об этом в репозитории ${p.appName} на GitHub.`,
+        ].join(' '),
   },
   'menu.play': {
     'Play': 'Игра',
@@ -43,7 +44,7 @@ module.exports = {
     'Pass': 'Пас',
     'Resign': 'Сдаться',
     'Estimate': 'Оценка счёта',
-    'Score': 'Счёт'
+    'Score': 'Счёт',
   },
   'menu.edit': {
     'Edit': 'Правка',
@@ -70,7 +71,7 @@ module.exports = {
     'Remove Node': 'Удалить',
     'Remove Other Variations': 'Удалить другие ветви',
     'Annotate': null,
-    'Add/View Comment': null
+    'Add/View Comment': null,
   },
   'menu.find': {
     'Find': 'Найти',
@@ -79,7 +80,7 @@ module.exports = {
     'Find Previous': 'Найти ранее',
     'Toggle Hotspot': 'Закладка',
     'Jump to Next Hotspot': 'Следующая закладка',
-    'Jump to Previous Hotspot': 'Предыдущая закладка'
+    'Jump to Previous Hotspot': 'Предыдущая закладка',
   },
   'menu.navigation': {
     'Navigation': 'Перемещение',
@@ -97,7 +98,7 @@ module.exports = {
     'Go to Move Number': 'Номер хода',
     'Enter a move number to go to': 'Введите номер хода',
     'Go to Next Game': 'Следующая игра',
-    'Go to Previous Game': 'Предыдущая игра'
+    'Go to Previous Game': 'Предыдущая игра',
   },
   'menu.engines': {
     'Engines': 'Программы',
@@ -112,7 +113,7 @@ module.exports = {
       'Сначала назначьте программу игроку.',
     '(Unnamed Engine)': '(Безымянная программа)',
     'Manage Engines…': 'Управление программами',
-    'Clear Console': 'Очистить консоль'
+    'Clear Console': 'Очистить консоль',
   },
   'menu.tools': {
     'Tools': 'Инструменты',
@@ -125,7 +126,7 @@ module.exports = {
     'Flip Horizontally': 'Отразить по горизонтали',
     'Flip Vertically': 'Отразить по вертикали',
     'Invert Colors': 'Инвертировать цвета',
-    'Reset': 'Сбросить'
+    'Reset': 'Сбросить',
   },
   'menu.view': {
     'View': 'Вид',
@@ -150,14 +151,14 @@ module.exports = {
     'Increase': 'Увеличить',
     'Decrease': 'Уменьшить',
     'Reset': 'Сбросить',
-    'Transform Board': 'Преобразование доски'
+    'Transform Board': 'Преобразование доски',
   },
   'menu.help': {
     'Help': 'Справка',
-    '${appName} v${version}': p => `${p.appName} ${p.version}`,
+    '${appName} v${version}': (p) => `${p.appName} ${p.version}`,
     'Check for Updates': 'Проверить обновления',
     'GitHub Repository': 'GitHub репозиторий…',
-    'Report Issue': 'Сообщить об ошибке…'
+    'Report Issue': 'Сообщить об ошибке…',
   },
   'menu.developer': {
     'Developer': 'Разработка',
@@ -168,38 +169,38 @@ module.exports = {
       'Файл перевода является файлом JavaScript и может быть использован для выполнения произвольного кода на вашем компьютере.\nЭто может быть крайне опасно, поэтому рекомендуется загружать только файлы от авторов, которым вы доверяете.',
     'I understand': 'Я понимаю',
     'JavaScript Files': 'JavaScript файл',
-    'Unload Language File': 'Выгрузить файл перевода'
+    'Unload Language File': 'Выгрузить файл перевода',
   },
   'menu.macos': {
-    'Text': 'Текст'
+    'Text': 'Текст',
   },
   'App': {
     'Press Esc to exit full screen mode':
       'Нажмите Esc для выхода из полноэкранного режима',
-    'Press Alt to show menu bar': 'Нажмите Alt для отображения меню'
+    'Press Alt to show menu bar': 'Нажмите Alt для отображения меню',
   },
   'ContentDisplay': {
-    'Jump to Move Number': 'Перейти к номеру хода'
+    'Jump to Move Number': 'Перейти к номеру хода',
   },
   'dialog': {
-    'OK': 'OK'
+    'OK': 'OK',
   },
   'EngineSyncer': {
     'GTP engines don’t support invalid board positions.':
       'GTP программа не поддерживает неправильную позицию на доске',
-    'GTP engines only support board sizes that don’t exceed ${length}.': p =>
+    'GTP engines only support board sizes that don’t exceed ${length}.': (p) =>
       `GTP программа поддерживает только размеры доски, которые не превышают ${p.length}.`,
     'Current board arrangement can’t be recreated on the GTP engine.':
       'Текущая позиция на доске не может быть воссоздана на GTP программе',
     'GTP engine can’t be synced to current state.':
-      'GTP программа не может быть синхронизирована с текущим состоянием.'
+      'GTP программа не может быть синхронизирована с текущим состоянием.',
   },
   'gtplogger': {
     'You have an invalid log folder for GTP console logging in your settings.\n\nPlease make sure the log directory is valid and writable, or disable GTP console logging.':
-      'У вас неправильный каталог для журнала консоли GTP в ваших настройках.\nУбедитесь, что каталог журнала правильный и доступен для записи, или отключите ведение журнала консоли GTP.'
+      'У вас неправильный каталог для журнала консоли GTP в ваших настройках.\nУбедитесь, что каталог журнала правильный и доступен для записи, или отключите ведение журнала консоли GTP.',
   },
   'sabaki.window': {
-    'Game ${gameNumber}': p => `Игра ${p.gameNumber}`
+    'Game ${gameNumber}': (p) => `Игра ${p.gameNumber}`,
   },
   'sabaki.file': {
     'All Files': 'Все файлы',
@@ -209,13 +210,14 @@ module.exports = {
     'Save': 'Сохранить',
     'Don’t Save': 'Не сохранять',
     'Cancel': 'Отмена',
-    'This file has been changed outside of ${appName}.\nDo you want to reload the file? Your changes will be lost.': p =>
-      [
-        `Файл был изменен вне ${p.appName}.`,
-        'Вы хотите перезагрузить файл? Ваши изменения будут потеряны.'
-      ].join('\n'),
+    'This file has been changed outside of ${appName}.\nDo you want to reload the file? Your changes will be lost.':
+      (p) =>
+        [
+          `Файл был изменен вне ${p.appName}.`,
+          'Вы хотите перезагрузить файл? Ваши изменения будут потеряны.',
+        ].join('\n'),
     'Reload': 'Перезагрузить',
-    'Don’t Reload': 'Не перезагружать'
+    'Don’t Reload': 'Не перезагружать',
   },
   'sabaki.play': {
     'Edit Label': 'Редактировать метку',
@@ -225,17 +227,17 @@ module.exports = {
     'Play Anyway': 'Сделать ход',
     'Don’t Play': 'Не делать ход',
     'You are about to play a suicide move.\nThis is invalid in some rulesets.':
-      'Вы собираетесь сделать самоубийственный ход.\nЭто недопустимо в некоторых правилах.'
+      'Вы собираетесь сделать самоубийственный ход.\nЭто недопустимо в некоторых правилах.',
   },
   'sabaki.engine': {
     'Connection Failed': 'Подключение не удалось',
-    '${engine} has failed to generate a move.': p =>
+    '${engine} has failed to generate a move.': (p) =>
       `${p.engine} не удалось сгенерировать ход.`,
-    '${engine} has resigned.': p => `${p.engine} сдаётся.`,
+    '${engine} has resigned.': (p) => `${p.engine} сдаётся.`,
     'Please attach one or more engines first.':
       'Сначала прикрепите одну или несколько программ.',
     'The selected engine does not support analysis.':
-      'Выбранная программа не поддерживает анализ.'
+      'Выбранная программа не поддерживает анализ.',
   },
   'sabaki.node': {
     'Do you really want to remove this node?':
@@ -244,7 +246,7 @@ module.exports = {
     'Cancel': 'Отмена',
     'Do you really want to remove all other variations?':
       'Вы действительно хотите удалить все другие ветви?',
-    'Remove Variations': 'Удалить'
+    'Remove Variations': 'Удалить',
   },
   'menu.comment': {
     'Clear Annotations': 'Очистить метки',
@@ -256,12 +258,12 @@ module.exports = {
     'Interesting Move': 'Интересный ход',
     'Doubtful Move': 'Сомнительный ход',
     'Bad Move': 'Плохой ход',
-    'Hotspot': 'Закладка'
+    'Hotspot': 'Закладка',
   },
   'menu.variation': {
     'Add Variation': 'Добавить ветвь',
     'The root node cannot have sibling nodes.':
-      'Корневой узел не может иметь родственных узлов.'
+      'Корневой узел не может иметь родственных узлов.',
   },
   'menu.engineAction': {
     'Start': 'Запустить',
@@ -272,10 +274,10 @@ module.exports = {
     'Set as Analyzer': 'Назначить для анализа',
     'Set as Black Player': 'Назначить для чёрных',
     'Set as White Player': 'Назначить для белых',
-    'Go to Engine': 'К программе'
+    'Go to Engine': 'К программе',
   },
   'AutoplayBar': {
-    'sec per move': 'сек. на ход'
+    'sec per move': 'сек. на ход',
   },
   'EditBar': {
     'Stone Tool': 'Камень',
@@ -286,16 +288,16 @@ module.exports = {
     'Line Tool': 'Линия',
     'Arrow Tool': 'Стрелка',
     'Label Tool': 'Буква',
-    'Number Tool': 'Цифра'
+    'Number Tool': 'Цифра',
   },
   'FindBar': {
     'Find': 'Найти',
     'Next': 'Далее',
-    'Previous': 'Ранее'
+    'Previous': 'Ранее',
   },
   'GuessBar': {
     'Click on the board to guess the next move.':
-      'Нажмите на доску, чтобы угадать следующий ход.'
+      'Нажмите на доску, чтобы угадать следующий ход.',
   },
   'PlayBar': {
     'Pass': 'Пас',
@@ -311,20 +313,20 @@ module.exports = {
     'Change Player': 'Смена игрока',
     'White to play': 'Ход белых',
     'Black to play': 'Ход чёрных',
-    'White': 'Белые'
+    'White': 'Белые',
   },
   'ScoringBar': {
     'Details': 'Подробности',
     'Draw': 'Ничья',
     'Please select dead stones.': 'Отметьте мертвые камни.',
-    'Toggle group status.': 'Отметьте статус групп.'
+    'Toggle group status.': 'Отметьте статус групп.',
   },
   'AdvancedPropertiesDrawer': {
     'Remove': 'Удалить',
     'Enter property name': 'Введите имя свойства',
     'This property has been blocked.': 'Это свойство было заблокировано.',
     'Add': 'Добавить',
-    'Close': 'Закрыть'
+    'Close': 'Закрыть',
   },
   'CleanMarkupDrawer': {
     'From Current Position': 'Из текущей позиции',
@@ -342,7 +344,7 @@ module.exports = {
     'Hotspots markers': 'Закладки',
     'Winrate data': '% выигрыша',
     'Remove': 'Удалить',
-    'Close': 'Закрыть'
+    'Close': 'Закрыть',
   },
   'GameChooserDrawer': {
     'Black': 'Чёрные',
@@ -372,7 +374,7 @@ module.exports = {
     'Filter': 'Фильтр',
     'Add': 'Добавить',
     'Sort By': 'Сортировать по',
-    'Close': 'Закрыть'
+    'Close': 'Закрыть',
   },
   'InfoDrawer': {
     'Manual': 'Вручную',
@@ -396,13 +398,13 @@ module.exports = {
     'Komi': 'Коми',
     'Handicap': 'Фора',
     'No stones': 'Нет',
-    '${stones} stones': p => `${p.stones} камня`,
+    '${stones} stones': (p) => `${p.stones} камня`,
     'Board Size': 'Доска',
     'OK': 'OK',
-    'Cancel': 'Отмена'
+    'Cancel': 'Отмена',
   },
   'PreferencesDrawer': {
-    'Please restart ${appName} to apply your language setting.': p =>
+    'Please restart ${appName} to apply your language setting.': (p) =>
       `Перезапустите ${p.appName} для изменения языка.`,
     'Enable hardware acceleration if possible':
       'Включить аппаратное ускорение, если возможно',
@@ -451,7 +453,7 @@ module.exports = {
     'Default': 'По умолчанию',
     'Install Theme…': 'Установить тему…',
     'Get more themes…': 'Получить больше тем…',
-    'by ${author}': p => `Автор ${p.author}`,
+    'by ${author}': (p) => `Автор ${p.author}`,
     'Homepage': 'Домашняя страница…',
     'All Files': 'Все файлы',
     'Remove': 'Удалить',
@@ -464,7 +466,7 @@ module.exports = {
     'General': 'Основные',
     'Themes': 'Темы',
     'Engines': 'Программы',
-    'Close': 'Закрыть'
+    'Close': 'Закрыть',
   },
   'ScoreDrawer': {
     'Black': 'Чёрные',
@@ -479,11 +481,11 @@ module.exports = {
     'Total': 'Всего',
     'Result:': 'Результат:',
     'Update Result': 'Обновить результат',
-    'Close': 'Закрыть'
+    'Close': 'Закрыть',
   },
   'CommentBox': {
-    'Result: ${result}': p => `Результат: ${p.result}`,
-    '${a}-${b} Point': p => `пункт ${p.a}-${p.b}`,
+    'Result: ${result}': (p) => `Результат: ${p.result}`,
+    '${a}-${b} Point': (p) => `пункт ${p.a}-${p.b}`,
     'View article on Sensei’s Library': 'Посмотреть статью на Sensei’s Library',
     'Bad move': 'Плохой ход',
     'Very bad move': 'Очень плохой ход',
@@ -503,7 +505,7 @@ module.exports = {
     'Very unclear position': 'Очень неясная позиция',
     'Edit': 'Редактировать',
     'Title': 'Заголовок',
-    'Comment': 'Комментарий'
+    'Comment': 'Комментарий',
   },
   'PeerList': {
     'Running': 'Запущено',
@@ -513,20 +515,20 @@ module.exports = {
     'Plays as White': 'Играть за белых',
     'Attach Engine…': 'Подключить программу',
     'Start Engine vs. Engine Game': 'Запустить игру программы с программой',
-    'Stop Engine vs. Engine Game': 'Остановить игру программы с программой'
+    'Stop Engine vs. Engine Game': 'Остановить игру программы с программой',
   },
   'WinrateGraph': {
     'Black': 'Чёрные',
     'White': 'Белые',
     'Black Winrate:': 'Вероятность выигрыша чёрных',
-    'White Winrate:': 'Вероятность выигрыша белых'
+    'White Winrate:': 'Вероятность выигрыша белых',
   },
   'fileformats': {
     'Tygem GIB': 'Tygem',
     'Game Records': 'Записи игр',
     'wBaduk NGF': 'WBaduk',
     'Smart Game Format': 'Smart Game Format',
-    'PandaNET UGF': 'Pandanet'
+    'PandaNET UGF': 'Pandanet',
   },
   'boardmatcher': {
     'Low Chinese Opening': 'Низкое китайское фусэки',
@@ -586,6 +588,6 @@ module.exports = {
     'Fill': 'Заполнение',
     'Connect': 'Соединение',
     'Tengen': 'Тэнгэн',
-    'Hoshi': 'Хоси'
-  }
+    'Hoshi': 'Хоси',
+  },
 }
