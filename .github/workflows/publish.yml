@@ -37,8 +37,7 @@ jobs:
 
       - run: npm ci
 
-      - name: Test
-        run: node ./ci/test.js
+      - run: npm test
 
       - name: Publish to npm
         run: |

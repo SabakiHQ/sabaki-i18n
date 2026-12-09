@@ -405,7 +405,7 @@ module.exports = {
   },
   'PreferencesDrawer': {
     'Please restart ${appName} to apply your language setting.': (p) =>
-      '언어 설정을 적용하려면 ${p.appName}을 다시 시작해 주십시오.',
+      `언어 설정을 적용하려면 ${p.appName}을 다시 시작해 주십시오.`,
     'Enable hardware acceleration if possible': '가능하다면 하드웨어 가속 사용',
     'Check for updates at startup': '시작할 때 업데이트 확인',
     'Enable sounds': '소리 켜기',
