@@ -3,6 +3,10 @@
   "version": "0.51.1-1",
   "description": "Home of Sabaki's translation efforts",
   "main": "./src/index.js",
+  "files": [
+    "src",
+    "index.json"
+  ],
   "scripts": {
     "test": "node --test --test-timeout=60000 \"tests/*.test.js\"",
     "format": "prettier \"**/*.{js,json,md}\" --write",
