@@ -86,11 +86,11 @@ fs.writeFileSync(
 let pkg = require('../package.json')
 
 if (!pkg.version.startsWith(`${sabakiPackage.version}-`)) {
-  pkg.version = `${sabakiPackage.version}-0`
-
-  fs.writeFileSync(
-    path.join(root, 'package.json'),
-    JSON.stringify(pkg, null, '  ') + '\n',
+  // npm rather than writing package.json, so that the lockfile follows
+  run(
+    'npm',
+    ['version', `${sabakiPackage.version}-0`, '--no-git-tag-version'],
+    root,
   )
 }
 

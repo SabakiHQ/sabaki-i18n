@@ -110,10 +110,10 @@ and commit the result.
 ### Release
 
 Versions have the form `<Sabaki version>-<n>`. A sync sets the version to
-`<Sabaki version>-0` when Sabaki has moved on; `npm run bump` goes from `-<n>`
-to `-<n+1>` in between. Either way a release is the version commit and its tag
-(`npm version <version>` or `npm run bump`), pushed with
-`git push --follow-tags`.
+`<Sabaki version>-0` when Sabaki has moved on, as part of the sync commit; tag
+that commit once it is on master (`git tag -a v<version> -m <version>`). In
+between, `npm run bump` goes from `-<n>` to `-<n+1>` and makes the commit and
+the tag itself. Either way, `git push --follow-tags` releases it.
 
 Sabaki depends on an exact version of this package, so a release only reaches
 users once Sabaki's `package.json` is updated to it.
