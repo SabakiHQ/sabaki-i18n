@@ -3,8 +3,8 @@
     "name": "English",
     "nativeName": "English",
     "stats": {
-      "totalStringsCount": 462,
-      "translatedStringsCount": 462,
+      "totalStringsCount": 482,
+      "translatedStringsCount": 482,
       "progress": 1,
       "unusedFlags": 0
     }
@@ -13,90 +13,90 @@
     "name": "Spanish",
     "nativeName": "Español",
     "stats": {
-      "totalStringsCount": 462,
-      "translatedStringsCount": 453,
-      "progress": 0.9805194805194806,
-      "unusedFlags": 0
+      "totalStringsCount": 489,
+      "translatedStringsCount": 455,
+      "progress": 0.9304703476482618,
+      "unusedFlags": 7
     }
   },
   "ru": {
     "name": "Russian",
     "nativeName": "русский",
     "stats": {
-      "totalStringsCount": 462,
-      "translatedStringsCount": 461,
-      "progress": 0.9978354978354979,
-      "unusedFlags": 0
+      "totalStringsCount": 489,
+      "translatedStringsCount": 462,
+      "progress": 0.9447852760736196,
+      "unusedFlags": 7
     }
   },
   "ja": {
     "name": "Japanese",
     "nativeName": "日本語",
     "stats": {
-      "totalStringsCount": 463,
-      "translatedStringsCount": 446,
-      "progress": 0.9632829373650108,
-      "unusedFlags": 1
+      "totalStringsCount": 490,
+      "translatedStringsCount": 463,
+      "progress": 0.9448979591836735,
+      "unusedFlags": 8
     }
   },
   "ko": {
     "name": "Korean",
     "nativeName": "한국어",
     "stats": {
-      "totalStringsCount": 463,
+      "totalStringsCount": 490,
       "translatedStringsCount": 442,
-      "progress": 0.9546436285097192,
-      "unusedFlags": 1
+      "progress": 0.9020408163265307,
+      "unusedFlags": 8
     }
   },
   "zh-Hans": {
     "name": "Simplified Chinese",
     "nativeName": "简体中文",
     "stats": {
-      "totalStringsCount": 463,
-      "translatedStringsCount": 446,
-      "progress": 0.9632829373650108,
-      "unusedFlags": 1
+      "totalStringsCount": 490,
+      "translatedStringsCount": 465,
+      "progress": 0.9489795918367347,
+      "unusedFlags": 8
     }
   },
   "zh-Hant": {
     "name": "Traditional Chinese",
     "nativeName": "繁體中文",
     "stats": {
-      "totalStringsCount": 463,
-      "translatedStringsCount": 462,
-      "progress": 0.9978401727861771,
-      "unusedFlags": 1
+      "totalStringsCount": 490,
+      "translatedStringsCount": 464,
+      "progress": 0.9469387755102041,
+      "unusedFlags": 8
     }
   },
   "fr": {
     "name": "French",
     "nativeName": "Français",
     "stats": {
-      "totalStringsCount": 462,
-      "translatedStringsCount": 453,
-      "progress": 0.9805194805194806,
-      "unusedFlags": 0
+      "totalStringsCount": 489,
+      "translatedStringsCount": 455,
+      "progress": 0.9304703476482618,
+      "unusedFlags": 7
     }
   },
   "tr": {
     "name": "Turkish",
     "nativeName": "Türkçe",
     "stats": {
-      "totalStringsCount": 462,
+      "totalStringsCount": 489,
       "translatedStringsCount": 453,
-      "progress": 0.9805194805194806,
-      "unusedFlags": 0
+      "progress": 0.9263803680981595,
+      "unusedFlags": 7
     }
   },
   "pt-br": {
     "name": "Brazilian Portuguese",
     "nativeName": "Português Brasileiro",
     "stats": {
-      "totalStringsCount": 463,
+      "totalStringsCount": 489,
       "translatedStringsCount": 453,
-      "progress": 0.978401727861771,
-      "unusedFlags": 1
+      "progress": 0.9263803680981595,
+      "unusedFlags": 7
     }
   }
 }

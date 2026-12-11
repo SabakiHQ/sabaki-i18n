@@ -9,15 +9,15 @@ Home of Sabaki's translation efforts.
 | Language                                    | File              | Progress |
 | ------------------------------------------- | ----------------- | -------- |
 | English (English)                           | `en.i18n.js`      | 100%     |
-| Español (Spanish)                           | `es.i18n.js`      | 98%      |
-| Français (French)                           | `fr.i18n.js`      | 98%      |
-| 日本語 (Japanese)                           | `ja.i18n.js`      | 96%      |
-| 한국어 (Korean)                             | `ko.i18n.js`      | 95%      |
-| Português Brasileiro (Brazilian Portuguese) | `pt-br.i18n.js`   | 97%      |
-| русский (Russian)                           | `ru.i18n.js`      | 99%      |
-| Türkçe (Turkish)                            | `tr.i18n.js`      | 98%      |
-| 简体中文 (Simplified Chinese)               | `zh-Hans.i18n.js` | 96%      |
-| 繁體中文 (Traditional Chinese)              | `zh-Hant.i18n.js` | 99%      |
+| Español (Spanish)                           | `es.i18n.js`      | 93%      |
+| Français (French)                           | `fr.i18n.js`      | 93%      |
+| 日本語 (Japanese)                           | `ja.i18n.js`      | 94%      |
+| 한국어 (Korean)                             | `ko.i18n.js`      | 90%      |
+| Português Brasileiro (Brazilian Portuguese) | `pt-br.i18n.js`   | 92%      |
+| русский (Russian)                           | `ru.i18n.js`      | 94%      |
+| Türkçe (Turkish)                            | `tr.i18n.js`      | 92%      |
+| 简体中文 (Simplified Chinese)               | `zh-Hans.i18n.js` | 94%      |
+| 繁體中文 (Traditional Chinese)              | `zh-Hant.i18n.js` | 94%      |
 
 <!-- end-progress-table -->
 
@@ -110,10 +110,10 @@ and commit the result.
 ### Release
 
 Versions have the form `<Sabaki version>-<n>`. A sync sets the version to
-`<Sabaki version>-0` when Sabaki has moved on; `npm run bump` goes from `-<n>`
-to `-<n+1>` in between. Either way a release is the version commit and its tag
-(`npm version <version>` or `npm run bump`), pushed with
-`git push --follow-tags`.
+`<Sabaki version>-0` when Sabaki has moved on, as part of the sync commit; tag
+that commit once it is on master (`git tag -a v<version> -m <version>`). In
+between, `npm run bump` goes from `-<n>` to `-<n+1>` and makes the commit and
+the tag itself. Either way, `git push --follow-tags` releases it.
 
 Sabaki depends on an exact version of this package, so a release only reaches
 users once Sabaki's `package.json` is updated to it.
