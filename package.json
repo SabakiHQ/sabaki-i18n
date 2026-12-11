@@ -38,6 +38,6 @@
     "quoteProps": "preserve"
   },
   "devDependencies": {
-    "prettier": "3.9.4"
+    "prettier": "3.10.2"
   }
 }
