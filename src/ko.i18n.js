@@ -13,26 +13,27 @@ module.exports = {
     'Game Info': '대국 정보',
     'Manage Games…': '여러 판 관리',
     'Preferences…': '환경 설정',
-    'Quit': null
+    'Quit': null,
   },
   'updater': {
     'Download Update': '업데이트 다운로드',
     'View Changelog': '변경 내역 보기',
     'Not Now': '나중에',
-    '${appName} v${version} is available now.': p =>
+    '${appName} v${version} is available now.': (p) =>
       `${p.appName} v${p.version}을 내려받을 수 있습니다.`,
     'OK': '확인',
     'No updates available': '가능한 업데이트가 없습니다.',
-    '${appName} v${version} is the latest version.': p =>
-      `${p.appName} v${p.version}은 최신 버전입니다.`
+    '${appName} v${version} is the latest version.': (p) =>
+      `${p.appName} v${p.version}은 최신 버전입니다.`,
   },
   'exception': {
-    '${appName} v${version}': p => `${p.appName} v${p.version}`,
-    'Something weird happened. ${appName} will shut itself down. If possible, please report this on ${appName}’s repository on GitHub.': p =>
-      [
-        `Something weird happened. ${p.appName}이 종료됩니다.`,
-        `가능하다면, ${p.appName}의 GitHub 저장소에 보고해 주십시오.`
-      ].join(' ')
+    '${appName} v${version}': (p) => `${p.appName} v${p.version}`,
+    'Something weird happened. ${appName} will shut itself down. If possible, please report this on ${appName}’s repository on GitHub.':
+      (p) =>
+        [
+          `Something weird happened. ${p.appName}이 종료됩니다.`,
+          `가능하다면, ${p.appName}의 GitHub 저장소에 보고해 주십시오.`,
+        ].join(' '),
   },
   'menu.play': {
     'Play': '두기',
@@ -43,7 +44,7 @@ module.exports = {
     'Pass': '착수 넘김',
     'Resign': '기권',
     'Estimate': '형세분석',
-    'Score': '계가'
+    'Score': '계가',
   },
   'menu.edit': {
     'Edit': '편집',
@@ -70,7 +71,7 @@ module.exports = {
     'Remove Node': '노드 제거',
     'Remove Other Variations': '다른 변화도 삭제',
     'Annotate': null,
-    'Add/View Comment': null
+    'Add/View Comment': null,
   },
   'menu.find': {
     'Find': '찾기',
@@ -79,7 +80,7 @@ module.exports = {
     'Find Previous': '이전 찾기',
     'Toggle Hotspot': '책갈피 끼우기/빼기',
     'Jump to Next Hotspot': '다음 책갈피로 이동',
-    'Jump to Previous Hotspot': '이전 책갈피로 이동'
+    'Jump to Previous Hotspot': '이전 책갈피로 이동',
   },
   'menu.navigation': {
     'Navigation': '탐색',
@@ -97,7 +98,7 @@ module.exports = {
     'Go to Move Number': '수순으로 이동',
     'Enter a move number to go to': '몇 수째로 이동할지 입력하십시오',
     'Go to Next Game': '다음 판으로 이동',
-    'Go to Previous Game': '이전 판으로 이동'
+    'Go to Previous Game': '이전 판으로 이동',
   },
   'menu.engines': {
     'Engines': '엔진',
@@ -112,7 +113,7 @@ module.exports = {
       '먼저 대국자로 엔진을 지정해 주십시오.',
     '(Unnamed Engine)': '(이름 없는 엔진)',
     'Manage Engines…': '엔진 관리',
-    'Clear Console': '콘솔 내역 지우기'
+    'Clear Console': '콘솔 내역 지우기',
   },
   'menu.tools': {
     'Tools': '도구',
@@ -125,7 +126,7 @@ module.exports = {
     'Flip Horizontally': '좌우로 뒤집기',
     'Flip Vertically': '위아래로 뒤집기',
     'Invert Colors': '흑백 바꾸기',
-    'Reset': '기본값으로'
+    'Reset': '기본값으로',
   },
   'menu.view': {
     'View': '보기',
@@ -150,14 +151,14 @@ module.exports = {
     'Increase': '확대',
     'Decrease': '축소',
     'Reset': '기본값으로',
-    'Transform Board': '바둑판 변형'
+    'Transform Board': '바둑판 변형',
   },
   'menu.help': {
     'Help': '도움말',
-    '${appName} v${version}': p => `${p.appName} v${p.version}`,
+    '${appName} v${version}': (p) => `${p.appName} v${p.version}`,
     'Check for Updates': '업데이트 확인',
     'GitHub Repository': 'GitHub 저장소',
-    'Report Issue': '문제 보고하기'
+    'Report Issue': '문제 보고하기',
   },
   'menu.developer': {
     'Developer': '개발자',
@@ -168,38 +169,38 @@ module.exports = {
       '언어 파일은 기본적으로 JavaScript 파일로, 임의의 코드를 실행하는 데 사용될 수 있습니다.\n\n매우 위험할 수 있으므로, 믿을 수 있는 제작자의 언어 파일만을 불러오기를 권장합니다.',
     'I understand': '이해했습니다',
     'JavaScript Files': 'JavaScript 파일',
-    'Unload Language File': '불러온 언어 파일 해제'
+    'Unload Language File': '불러온 언어 파일 해제',
   },
   'menu.macos': {
-    'Text': '텍스트'
+    'Text': '텍스트',
   },
   'App': {
     'Press Esc to exit full screen mode':
       '전체 화면 모드를 나가려면 Esc 키를 누르십시오.',
-    'Press Alt to show menu bar': '메뉴 바를 보려면 Alt 키를 누르십시오'
+    'Press Alt to show menu bar': '메뉴 바를 보려면 Alt 키를 누르십시오',
   },
   'ContentDisplay': {
-    'Jump to Move Number': '수순으로 이동'
+    'Jump to Move Number': '수순으로 이동',
   },
   'dialog': {
-    'OK': '확인'
+    'OK': '확인',
   },
   'EngineSyncer': {
     'GTP engines don’t support invalid board positions.':
       'GTP 엔진이 규칙에 어긋난 수를 지원하지 않습니다.',
-    'GTP engines only support board sizes that don’t exceed ${length}.': p =>
+    'GTP engines only support board sizes that don’t exceed ${length}.': (p) =>
       `GTP 엔진이 ${p.length}를 넘지 않는 크기의 바둑판 크기만 지원합니다.`,
     'Current board arrangement can’t be recreated on the GTP engine.':
       '현재 국면을 GTP 엔진에서 다시 만들 수 없습니다.',
     'GTP engine can’t be synced to current state.':
-      'GTP 엔진을 현재 상태로 동기화할 수 없습니다.'
+      'GTP 엔진을 현재 상태로 동기화할 수 없습니다.',
   },
   'gtplogger': {
     'You have an invalid log folder for GTP console logging in your settings.\n\nPlease make sure the log directory is valid and writable, or disable GTP console logging.':
-      'GTP 콘솔 기록을 기록할 폴더가 잘못 설정되어 있습니다.\n\n기록할 디렉토리가 유효하고 쓰기 가능한지 확인하시거나, GTP 콘솔 기록을 비활성화하십시오.'
+      'GTP 콘솔 기록을 기록할 폴더가 잘못 설정되어 있습니다.\n\n기록할 디렉토리가 유효하고 쓰기 가능한지 확인하시거나, GTP 콘솔 기록을 비활성화하십시오.',
   },
   'sabaki.window': {
-    'Game ${gameNumber}': p => `${p.gameNumber}번째 판`
+    'Game ${gameNumber}': (p) => `${p.gameNumber}번째 판`,
   },
   'sabaki.file': {
     'All Files': '모든 파일',
@@ -209,13 +210,14 @@ module.exports = {
     'Save': '저장',
     'Don’t Save': '저장하지 않기',
     'Cancel': '취소',
-    'This file has been changed outside of ${appName}.\nDo you want to reload the file? Your changes will be lost.': p =>
-      [
-        `이 파일은 ${p.appName}가 아닌 다른 곳에서 변경되었습니다.`,
-        '파일을 다시 불러오시겠습니까? 변경 사항은 모두 사라집니다.'
-      ].join('\n'),
+    'This file has been changed outside of ${appName}.\nDo you want to reload the file? Your changes will be lost.':
+      (p) =>
+        [
+          `이 파일은 ${p.appName}가 아닌 다른 곳에서 변경되었습니다.`,
+          '파일을 다시 불러오시겠습니까? 변경 사항은 모두 사라집니다.',
+        ].join('\n'),
     'Reload': '다시 불러오기',
-    'Don’t Reload': '다시 불러오지 않기'
+    'Don’t Reload': '다시 불러오지 않기',
   },
   'sabaki.play': {
     'Edit Label': '문자 편집',
@@ -225,17 +227,17 @@ module.exports = {
     'Play Anyway': '무시하고 두기',
     'Don’t Play': '두지 않기',
     'You are about to play a suicide move.\nThis is invalid in some rulesets.':
-      '자살수를 두려고 하십니다.\n일부 규칙에서는 착수금지입니다.'
+      '자살수를 두려고 하십니다.\n일부 규칙에서는 착수금지입니다.',
   },
   'sabaki.engine': {
     'Connection Failed': '연결에 실패했습니다.',
-    '${engine} has failed to generate a move.': p =>
+    '${engine} has failed to generate a move.': (p) =>
       `${p.engine}이 다음 수를 두는 데 실패했습니다.`,
-    '${engine} has resigned.': p => `${p.engine}이/가 기권했습니다.`,
+    '${engine} has resigned.': (p) => `${p.engine}이/가 기권했습니다.`,
     'Please attach one or more engines first.':
       '먼저 하나 이상의 엔진을 연결해 주십시오.',
     'The selected engine does not support analysis.':
-      '선택한 엔진은 분석을 지원하지 않습니다.'
+      '선택한 엔진은 분석을 지원하지 않습니다.',
   },
   'sabaki.node': {
     'Do you really want to remove this node?':
@@ -244,7 +246,7 @@ module.exports = {
     'Cancel': '취소',
     'Do you really want to remove all other variations?':
       '정말 다른 모든 변화도를 삭제하시겠습니까?',
-    'Remove Variations': '변화도 삭제'
+    'Remove Variations': '변화도 삭제',
   },
   'menu.comment': {
     'Clear Annotations': '주석 지우기',
@@ -256,12 +258,12 @@ module.exports = {
     'Interesting Move': '재미있는 수',
     'Doubtful Move': '의문수',
     'Bad Move': '악수',
-    'Hotspot': '책갈피'
+    'Hotspot': '책갈피',
   },
   'menu.variation': {
     'Add Variation': '변화도 추가',
     'The root node cannot have sibling nodes.':
-      '뿌리 노드는 자매 노드를 가질 수 없습니다.'
+      '뿌리 노드는 자매 노드를 가질 수 없습니다.',
   },
   'menu.engineAction': {
     'Start': '시작',
@@ -272,10 +274,10 @@ module.exports = {
     'Set as Analyzer': '분석 엔진으로 설정',
     'Set as Black Player': '흑으로 설정',
     'Set as White Player': '백으로 설정',
-    'Go to Engine': '이 엔진으로 이동'
+    'Go to Engine': '이 엔진으로 이동',
   },
   'AutoplayBar': {
-    'sec per move': '한 수당 시간(초)'
+    'sec per move': '한 수당 시간(초)',
   },
   'EditBar': {
     'Stone Tool': '돌 배치',
@@ -286,16 +288,16 @@ module.exports = {
     'Line Tool': '선 표시',
     'Arrow Tool': '화살표 표시',
     'Label Tool': '문자 표시',
-    'Number Tool': '숫자 표시'
+    'Number Tool': '숫자 표시',
   },
   'FindBar': {
     'Find': '찾기',
     'Next': '다음',
-    'Previous': '이전'
+    'Previous': '이전',
   },
   'GuessBar': {
     'Click on the board to guess the next move.':
-      '바둑판을 클릭해 다음 수를 맞추십시오.'
+      '바둑판을 클릭해 다음 수를 맞추십시오.',
   },
   'PlayBar': {
     'Pass': '착수 넘김',
@@ -311,20 +313,20 @@ module.exports = {
     'Change Player': '대국자 바꾸기',
     'White to play': '백 둘 차례',
     'Black to play': '흑 둘 차례',
-    'White': '백'
+    'White': '백',
   },
   'ScoringBar': {
     'Details': '자세히',
     'Draw': '무승부',
     'Please select dead stones.': '사석을 지정해 주십시오.',
-    'Toggle group status.': '클릭하여 돌의 사활을 바꾸십시오.'
+    'Toggle group status.': '클릭하여 돌의 사활을 바꾸십시오.',
   },
   'AdvancedPropertiesDrawer': {
     'Remove': '제거',
     'Enter property name': '속성 이름을 입력하십시오',
     'This property has been blocked.': '이 속성은 입력할 수 없습니다.',
     'Add': '추가',
-    'Close': '닫기'
+    'Close': '닫기',
   },
   'CleanMarkupDrawer': {
     'From Current Position': '이 국면으로부터',
@@ -342,7 +344,7 @@ module.exports = {
     'Hotspots markers': '책갈피 표시',
     'Winrate data': '승률 데이터',
     'Remove': '제거',
-    'Close': '닫기'
+    'Close': '닫기',
   },
   'GameChooserDrawer': {
     'Black': '흑',
@@ -372,7 +374,7 @@ module.exports = {
     'Filter': '필터링',
     'Add': '추가',
     'Sort By': '정렬 기준',
-    'Close': '닫기'
+    'Close': '닫기',
   },
   'InfoDrawer': {
     'Manual': '직접 두기',
@@ -396,14 +398,14 @@ module.exports = {
     'Komi': '덤',
     'Handicap': '치석',
     'No stones': '맞바둑',
-    '${stones} stones': p => `${p.stones}점`,
+    '${stones} stones': (p) => `${p.stones}점`,
     'Board Size': '판 크기',
     'OK': '확인',
-    'Cancel': '취소'
+    'Cancel': '취소',
   },
   'PreferencesDrawer': {
-    'Please restart ${appName} to apply your language setting.': p =>
-      '언어 설정을 적용하려면 ${p.appName}을 다시 시작해 주십시오.',
+    'Please restart ${appName} to apply your language setting.': (p) =>
+      `언어 설정을 적용하려면 ${p.appName}을 다시 시작해 주십시오.`,
     'Enable hardware acceleration if possible': '가능하다면 하드웨어 가속 사용',
     'Check for updates at startup': '시작할 때 업데이트 확인',
     'Enable sounds': '소리 켜기',
@@ -448,7 +450,7 @@ module.exports = {
     'Default': '기본값',
     'Install Theme…': '테마 설치',
     'Get more themes…': '더 많은 테마 얻기',
-    'by ${author}': p => `${p.author} 제작`,
+    'by ${author}': (p) => `${p.author} 제작`,
     'Homepage': '홈페이지',
     'All Files': '모든 파일',
     'Remove': '제거',
@@ -462,7 +464,7 @@ module.exports = {
     'Engines': '엔진',
     'Close': '닫기',
     /* unused */ 'Instantly play out analysis variations on board':
-      '엔진 분석 변화도를 판에 한번에 보여주기'
+      '엔진 분석 변화도를 판에 한번에 보여주기',
   },
   'ScoreDrawer': {
     'Black': '흑',
@@ -477,11 +479,11 @@ module.exports = {
     'Total': '총합',
     'Result:': '결과:',
     'Update Result': '결과 갱신',
-    'Close': '닫기'
+    'Close': '닫기',
   },
   'CommentBox': {
-    'Result: ${result}': p => `결과: ${p.result}`,
-    '${a}-${b} Point': p => `${p.a}-${p.b}`,
+    'Result: ${result}': (p) => `결과: ${p.result}`,
+    '${a}-${b} Point': (p) => `${p.a}-${p.b}`,
     'View article on Sensei’s Library': 'Sensei’s Library에서 관련 글 보기',
     'Bad move': '악수',
     'Very bad move': '대악수',
@@ -501,7 +503,7 @@ module.exports = {
     'Very unclear position': '매우 불분명한 국면',
     'Edit': '편집',
     'Title': '제목',
-    'Comment': '해설'
+    'Comment': '해설',
   },
   'PeerList': {
     'Running': '작동 중',
@@ -511,20 +513,20 @@ module.exports = {
     'Plays as White': '백으로 두는 중',
     'Attach Engine…': '엔진 연결',
     'Start Engine vs. Engine Game': '엔진 대 엔진 대국 시작',
-    'Stop Engine vs. Engine Game': '엔진 대 엔진 대국 중단'
+    'Stop Engine vs. Engine Game': '엔진 대 엔진 대국 중단',
   },
   'WinrateGraph': {
     'Black': '흑',
     'White': '백',
     'Black Winrate:': '흑 승률',
-    'White Winrate:': '백 승률'
+    'White Winrate:': '백 승률',
   },
   'fileformats': {
     'Tygem GIB': '타이젬 GIB',
     'Game Records': '기보',
     'wBaduk NGF': '사이버오로 NGF',
     'Smart Game Format': '스마트 게임 포맷(SGF)',
-    'PandaNET UGF': null
+    'PandaNET UGF': null,
   },
   'boardmatcher': {
     'Low Chinese Opening': '낮은 중국식 포석',
@@ -584,6 +586,6 @@ module.exports = {
     'Fill': '단수 이음',
     'Connect': '연결',
     'Tengen': '천원',
-    'Hoshi': '화점'
-  }
+    'Hoshi': '화점',
+  },
 }

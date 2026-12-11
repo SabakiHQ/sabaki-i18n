@@ -13,26 +13,27 @@ module.exports = {
     'Game Info': 'Game &Info',
     'Manage Games…': '&Manage Games…',
     'Preferences…': '&Preferences…',
-    'Quit': '&Quit'
+    'Quit': '&Quit',
   },
   'updater': {
     'Download Update': 'Download Update',
     'View Changelog': 'View Changelog',
     'Not Now': 'Not Now',
-    '${appName} v${version} is available now.': p =>
+    '${appName} v${version} is available now.': (p) =>
       `${p.appName} v${p.version} is available now.`,
     'OK': 'OK',
     'No updates available': 'No updates available',
-    '${appName} v${version} is the latest version.': p =>
-      `${p.appName} v${p.version} is the latest version.`
+    '${appName} v${version} is the latest version.': (p) =>
+      `${p.appName} v${p.version} is the latest version.`,
   },
   'exception': {
-    '${appName} v${version}': p => `${p.appName} v${p.version}`,
-    'Something weird happened. ${appName} will shut itself down. If possible, please report this on ${appName}’s repository on GitHub.': p =>
-      [
-        `Something weird happened. ${p.appName} will shut itself down.`,
-        `If possible, please report this on ${p.appName}’s repository on GitHub.`
-      ].join(' ')
+    '${appName} v${version}': (p) => `${p.appName} v${p.version}`,
+    'Something weird happened. ${appName} will shut itself down. If possible, please report this on ${appName}’s repository on GitHub.':
+      (p) =>
+        [
+          `Something weird happened. ${p.appName} will shut itself down.`,
+          `If possible, please report this on ${p.appName}’s repository on GitHub.`,
+        ].join(' '),
   },
   'menu.play': {
     'Play': '&Play',
@@ -43,7 +44,7 @@ module.exports = {
     'Pass': '&Pass',
     'Resign': 'Resig&n',
     'Estimate': '&Estimate',
-    'Score': 'Sco&re'
+    'Score': 'Sco&re',
   },
   'menu.edit': {
     'Edit': '&Edit',
@@ -70,7 +71,7 @@ module.exports = {
     'Remove Node': '&Remove Node',
     'Remove Other Variations': 'Remove &Other Variations',
     'Annotate': '&Annotate',
-    'Add/View Comment': 'Add/&View Comment'
+    'Add/View Comment': 'Add/&View Comment',
   },
   'menu.find': {
     'Find': 'Fin&d',
@@ -79,7 +80,7 @@ module.exports = {
     'Find Previous': 'Find &Previous',
     'Toggle Hotspot': 'Toggle &Hotspot',
     'Jump to Next Hotspot': 'Jump to Ne&xt Hotspot',
-    'Jump to Previous Hotspot': 'Jump to Pre&vious Hotspot'
+    'Jump to Previous Hotspot': 'Jump to Pre&vious Hotspot',
   },
   'menu.navigation': {
     'Navigation': '&Navigation',
@@ -97,7 +98,7 @@ module.exports = {
     'Go to Move Number': 'Go to Move N&umber',
     'Enter a move number to go to': 'Enter a move number to go to',
     'Go to Next Game': 'Go to Ne&xt Game',
-    'Go to Previous Game': 'Go to Previou&s Game'
+    'Go to Previous Game': 'Go to Previou&s Game',
   },
   'menu.engines': {
     'Engines': 'Eng&ines',
@@ -112,7 +113,7 @@ module.exports = {
       'Please assign an engine to the player first.',
     '(Unnamed Engine)': '(Unnamed Engine)',
     'Manage Engines…': 'Manage &Engines…',
-    'Clear Console': '&Clear Console'
+    'Clear Console': '&Clear Console',
   },
   'menu.tools': {
     'Tools': '&Tools',
@@ -125,7 +126,7 @@ module.exports = {
     'Flip Horizontally': '&Flip Horizontally',
     'Flip Vertically': 'Flip &Vertically',
     'Invert Colors': '&Invert Colors',
-    'Reset': '&Reset'
+    'Reset': '&Reset',
   },
   'menu.view': {
     'View': '&View',
@@ -150,14 +151,14 @@ module.exports = {
     'Increase': '&Increase',
     'Decrease': '&Decrease',
     'Reset': '&Reset',
-    'Transform Board': 'T&ransform Board'
+    'Transform Board': 'T&ransform Board',
   },
   'menu.help': {
     'Help': '&Help',
-    '${appName} v${version}': p => `${p.appName} v${p.version}`,
+    '${appName} v${version}': (p) => `${p.appName} v${p.version}`,
     'Check for Updates': 'Check for &Updates',
     'GitHub Repository': 'GitHub &Repository',
-    'Report Issue': 'Report &Issue'
+    'Report Issue': 'Report &Issue',
   },
   'menu.developer': {
     'Developer': 'Devel&oper',
@@ -168,37 +169,37 @@ module.exports = {
       'A language file is basically a JavaScript file and can be used to execute arbitrary code on your computer.\n\nIt can be extremely dangerous, so it is recommended to only load language files from authors you trust.',
     'I understand': 'I understand',
     'JavaScript Files': 'JavaScript Files',
-    'Unload Language File': '&Unload Language File'
+    'Unload Language File': '&Unload Language File',
   },
   'menu.macos': {
-    'Text': 'Text'
+    'Text': 'Text',
   },
   'App': {
     'Press Esc to exit full screen mode': 'Press Esc to exit full screen mode',
-    'Press Alt to show menu bar': 'Press Alt to show menu bar'
+    'Press Alt to show menu bar': 'Press Alt to show menu bar',
   },
   'ContentDisplay': {
-    'Jump to Move Number': 'Jump to Move Number'
+    'Jump to Move Number': 'Jump to Move Number',
   },
   'dialog': {
-    'OK': 'OK'
+    'OK': 'OK',
   },
   'EngineSyncer': {
     'GTP engines don’t support invalid board positions.':
       'GTP engines don’t support invalid board positions.',
-    'GTP engines only support board sizes that don’t exceed ${length}.': p =>
+    'GTP engines only support board sizes that don’t exceed ${length}.': (p) =>
       `GTP engines only support board sizes that don’t exceed ${p.length}.`,
     'Current board arrangement can’t be recreated on the GTP engine.':
       'Current board arrangement can’t be recreated on the GTP engine.',
     'GTP engine can’t be synced to current state.':
-      'GTP engine can’t be synced to current state.'
+      'GTP engine can’t be synced to current state.',
   },
   'gtplogger': {
     'You have an invalid log folder for GTP console logging in your settings.\n\nPlease make sure the log directory is valid and writable, or disable GTP console logging.':
-      'You have an invalid log folder for GTP console logging in your settings.\n\nPlease make sure the log directory is valid and writable, or disable GTP console logging.'
+      'You have an invalid log folder for GTP console logging in your settings.\n\nPlease make sure the log directory is valid and writable, or disable GTP console logging.',
   },
   'sabaki.window': {
-    'Game ${gameNumber}': p => `Game ${p.gameNumber}`
+    'Game ${gameNumber}': (p) => `Game ${p.gameNumber}`,
   },
   'sabaki.file': {
     'All Files': 'All Files',
@@ -208,13 +209,14 @@ module.exports = {
     'Save': 'Save',
     'Don’t Save': 'Don’t Save',
     'Cancel': 'Cancel',
-    'This file has been changed outside of ${appName}.\nDo you want to reload the file? Your changes will be lost.': p =>
-      [
-        `This file has been changed outside of ${p.appName}.`,
-        'Do you want to reload the file? Your changes will be lost.'
-      ].join('\n'),
+    'This file has been changed outside of ${appName}.\nDo you want to reload the file? Your changes will be lost.':
+      (p) =>
+        [
+          `This file has been changed outside of ${p.appName}.`,
+          'Do you want to reload the file? Your changes will be lost.',
+        ].join('\n'),
     'Reload': 'Reload',
-    'Don’t Reload': 'Don’t Reload'
+    'Don’t Reload': 'Don’t Reload',
   },
   'sabaki.play': {
     'Edit Label': '&Edit Label',
@@ -224,17 +226,17 @@ module.exports = {
     'Play Anyway': 'Play Anyway',
     'Don’t Play': 'Don’t Play',
     'You are about to play a suicide move.\nThis is invalid in some rulesets.':
-      'You are about to play a suicide move.\nThis is invalid in some rulesets.'
+      'You are about to play a suicide move.\nThis is invalid in some rulesets.',
   },
   'sabaki.engine': {
     'Connection Failed': 'Connection Failed',
-    '${engine} has failed to generate a move.': p =>
+    '${engine} has failed to generate a move.': (p) =>
       `${p.engine} has failed to generate a move.`,
-    '${engine} has resigned.': p => `${p.engine} has resigned.`,
+    '${engine} has resigned.': (p) => `${p.engine} has resigned.`,
     'Please attach one or more engines first.':
       'Please attach one or more engines first.',
     'The selected engine does not support analysis.':
-      'The selected engine does not support analysis.'
+      'The selected engine does not support analysis.',
   },
   'sabaki.node': {
     'Do you really want to remove this node?':
@@ -243,7 +245,7 @@ module.exports = {
     'Cancel': 'Cancel',
     'Do you really want to remove all other variations?':
       'Do you really want to remove all other variations?',
-    'Remove Variations': 'Remove Variations'
+    'Remove Variations': 'Remove Variations',
   },
   'menu.comment': {
     'Clear Annotations': '&Clear Annotations',
@@ -255,12 +257,12 @@ module.exports = {
     'Interesting Move': '&Interesting Move',
     'Doubtful Move': '&Doubtful Move',
     'Bad Move': 'B&ad Move',
-    'Hotspot': '&Hotspot'
+    'Hotspot': '&Hotspot',
   },
   'menu.variation': {
     'Add Variation': '&Add Variation',
     'The root node cannot have sibling nodes.':
-      'The root node cannot have sibling nodes.'
+      'The root node cannot have sibling nodes.',
   },
   'menu.engineAction': {
     'Start': '&Start',
@@ -271,10 +273,10 @@ module.exports = {
     'Set as Analyzer': 'Set as &Analyzer',
     'Set as Black Player': 'Set as &Black Player',
     'Set as White Player': 'Set as &White Player',
-    'Go to Engine': '&Go to Engine'
+    'Go to Engine': '&Go to Engine',
   },
   'AutoplayBar': {
-    'sec per move': 'sec per move'
+    'sec per move': 'sec per move',
   },
   'EditBar': {
     'Stone Tool': 'Stone Tool',
@@ -285,16 +287,16 @@ module.exports = {
     'Line Tool': 'Line Tool',
     'Arrow Tool': 'Arrow Tool',
     'Label Tool': 'Label Tool',
-    'Number Tool': 'Number Tool'
+    'Number Tool': 'Number Tool',
   },
   'FindBar': {
     'Find': 'Find',
     'Next': 'Next',
-    'Previous': 'Previous'
+    'Previous': 'Previous',
   },
   'GuessBar': {
     'Click on the board to guess the next move.':
-      'Click on the board to guess the next move.'
+      'Click on the board to guess the next move.',
   },
   'PlayBar': {
     'Pass': '&Pass',
@@ -310,20 +312,20 @@ module.exports = {
     'Change Player': 'Change Player',
     'White to play': 'White to play',
     'Black to play': 'Black to play',
-    'White': 'White'
+    'White': 'White',
   },
   'ScoringBar': {
     'Details': 'Details',
     'Draw': 'Draw',
     'Please select dead stones.': 'Please select dead stones.',
-    'Toggle group status.': 'Toggle group status.'
+    'Toggle group status.': 'Toggle group status.',
   },
   'AdvancedPropertiesDrawer': {
     'Remove': 'Remove',
     'Enter property name': 'Enter property name',
     'This property has been blocked.': 'This property has been blocked.',
     'Add': 'Add',
-    'Close': 'Close'
+    'Close': 'Close',
   },
   'CleanMarkupDrawer': {
     'From Current Position': 'From Current &Position',
@@ -341,7 +343,7 @@ module.exports = {
     'Hotspots markers': 'Hotspots markers',
     'Winrate data': 'Winrate data',
     'Remove': 'Remove',
-    'Close': 'Close'
+    'Close': 'Close',
   },
   'GameChooserDrawer': {
     'Black': 'Black',
@@ -371,7 +373,7 @@ module.exports = {
     'Filter': 'Filter',
     'Add': 'Add',
     'Sort By': 'Sort By',
-    'Close': 'Close'
+    'Close': 'Close',
   },
   'InfoDrawer': {
     'Manual': 'Manual',
@@ -395,13 +397,13 @@ module.exports = {
     'Komi': 'Komi',
     'Handicap': 'Handicap',
     'No stones': 'No stones',
-    '${stones} stones': p => `${p.stones} stones`,
+    '${stones} stones': (p) => `${p.stones} stones`,
     'Board Size': 'Board Size',
     'OK': 'OK',
-    'Cancel': 'Cancel'
+    'Cancel': 'Cancel',
   },
   'PreferencesDrawer': {
-    'Please restart ${appName} to apply your language setting.': p =>
+    'Please restart ${appName} to apply your language setting.': (p) =>
       `Please restart ${p.appName} to apply your language setting.`,
     'Enable hardware acceleration if possible':
       'Enable hardware acceleration if possible',
@@ -449,7 +451,7 @@ module.exports = {
     'Default': 'Default',
     'Install Theme…': 'Install Theme…',
     'Get more themes…': 'Get more themes…',
-    'by ${author}': p => `by ${p.author}`,
+    'by ${author}': (p) => `by ${p.author}`,
     'Homepage': 'Homepage',
     'All Files': 'All Files',
     'Remove': 'Remove',
@@ -461,7 +463,7 @@ module.exports = {
     'General': 'General',
     'Themes': 'Themes',
     'Engines': 'Engines',
-    'Close': 'Close'
+    'Close': 'Close',
   },
   'ScoreDrawer': {
     'Black': 'Black',
@@ -476,11 +478,11 @@ module.exports = {
     'Total': 'Total',
     'Result:': 'Result:',
     'Update Result': 'Update Result',
-    'Close': 'Close'
+    'Close': 'Close',
   },
   'CommentBox': {
-    'Result: ${result}': p => `Result: ${p.result}`,
-    '${a}-${b} Point': p => `${p.a}-${p.b} Point`,
+    'Result: ${result}': (p) => `Result: ${p.result}`,
+    '${a}-${b} Point': (p) => `${p.a}-${p.b} Point`,
     'View article on Sensei’s Library': 'View article on Sensei’s Library',
     'Bad move': 'Bad move',
     'Very bad move': 'Very bad move',
@@ -500,7 +502,7 @@ module.exports = {
     'Very unclear position': 'Very unclear position',
     'Edit': 'Edit',
     'Title': 'Title',
-    'Comment': 'Comment'
+    'Comment': 'Comment',
   },
   'PeerList': {
     'Running': 'Running',
@@ -510,20 +512,20 @@ module.exports = {
     'Plays as White': 'Plays as White',
     'Attach Engine…': 'Attach Engine…',
     'Start Engine vs. Engine Game': 'Start Engine vs. Engine Game',
-    'Stop Engine vs. Engine Game': 'Stop Engine vs. Engine Game'
+    'Stop Engine vs. Engine Game': 'Stop Engine vs. Engine Game',
   },
   'WinrateGraph': {
     'Black': 'Black',
     'White': 'White',
     'Black Winrate:': 'Black Winrate:',
-    'White Winrate:': 'White Winrate:'
+    'White Winrate:': 'White Winrate:',
   },
   'fileformats': {
     'Tygem GIB': 'Tygem GIB',
     'Game Records': 'Game Records',
     'wBaduk NGF': 'wBaduk NGF',
     'Smart Game Format': 'Smart Game Format',
-    'PandaNET UGF': 'PandaNET UGF'
+    'PandaNET UGF': 'PandaNET UGF',
   },
   'boardmatcher': {
     'Low Chinese Opening': 'Low Chinese Opening',
@@ -583,6 +585,6 @@ module.exports = {
     'Fill': 'Fill',
     'Connect': 'Connect',
     'Tengen': 'Tengen',
-    'Hoshi': 'Hoshi'
-  }
+    'Hoshi': 'Hoshi',
+  },
 }

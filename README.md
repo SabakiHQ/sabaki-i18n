@@ -1,4 +1,4 @@
-# Sabaki I18n [![CI](https://github.com/SabakiHQ/sabaki-i18n/actions/workflows/ci.yml/badge.svg)](https://github.com/SabakiHQ/sabaki-i18n/actions/workflows/ci.yml) [![Daily Sync](https://github.com/SabakiHQ/sabaki-i18n/actions/workflows/dailySync.yml/badge.svg)](https://github.com/SabakiHQ/sabaki-i18n/actions/workflows/dailySync.yml)
+# Sabaki I18n [![CI](https://github.com/SabakiHQ/sabaki-i18n/actions/workflows/ci.yml/badge.svg)](https://github.com/SabakiHQ/sabaki-i18n/actions/workflows/ci.yml)
 
 Home of Sabaki's translation efforts.
 
@@ -35,9 +35,9 @@ determines the component of Sabaki the string belongs to:
 ```js
 module.exports = {
   '<context>': {
-    '<English string to be translated>': '<translation>'
+    '<English string to be translated>': '<translation>',
     // ...
-  }
+  },
   // ...
 }
 ```
@@ -68,7 +68,7 @@ replaced on runtime, so prepare for inconsistencies.
 - Always use real typographic punctuation symbols, such as apostrophe (’), or
   quotation marks (“ ”), etc.
 - There's no need to update your progress in the README or `index.json` file.
-  They will be automatically updated every day.
+  They are updated when the strings are synced with Sabaki.
 
 ### Add a new language
 
@@ -93,3 +93,27 @@ Set `name` to the English name of the language and `nativeName` to the name of
 the language in its own language. Once the language entry is there, copy the
 file `template.i18n.js` inside the `src` directory and name your copy
 `<language code>.i18n.js`.
+
+## Maintaining
+
+### Sync with Sabaki
+
+```
+npm run sync -- <path to a Sabaki checkout>
+```
+
+The checkout needs its dependencies installed. This extracts Sabaki's current
+strings, adds the new ones to every language file as `null`, marks the ones
+Sabaki no longer uses as `/* unused */` and updates the progress above. Review
+and commit the result.
+
+### Release
+
+Versions have the form `<Sabaki version>-<n>`. A sync sets the version to
+`<Sabaki version>-0` when Sabaki has moved on; `npm run bump` goes from `-<n>`
+to `-<n+1>` in between. Either way a release is the version commit and its tag
+(`npm version <version>` or `npm run bump`), pushed with
+`git push --follow-tags`.
+
+Sabaki depends on an exact version of this package, so a release only reaches
+users once Sabaki's `package.json` is updated to it.

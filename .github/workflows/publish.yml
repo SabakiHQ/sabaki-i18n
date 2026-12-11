@@ -1,11 +1,9 @@
 name: Publish
 
-# Release flow: `npm run bump` then `git push --follow-tags`. Pushing the
-# resulting `vX.Y.Z` tag triggers this workflow, which publishes that version to
-# npm via trusted publishing (OIDC, no token) and cuts a matching GitHub Release.
-#
-# A prerelease tag (e.g. v0.51.1-2) publishes under the `next` dist-tag instead
-# of `latest`, and its GitHub Release is marked as a prerelease.
+# Release flow: `npm version <Sabaki version>-<n>` (or `npm run bump`) then
+# `git push --follow-tags`. Pushing the resulting `v*` tag triggers this
+# workflow, which publishes that version to npm via trusted publishing (OIDC, no
+# token) and cuts a matching GitHub Release.
 
 on:
   push:
@@ -37,15 +35,12 @@ jobs:
 
       - run: npm ci
 
-      - name: Test
-        run: node ./ci/test.js
+      - run: npm test
 
+      # Every version of this package looks like a prerelease to npm
+      # (0.60.3-0), which refuses to publish one without an explicit tag.
       - name: Publish to npm
-        run: |
-          case "$GITHUB_REF_NAME" in
-            *-*) npm publish --tag next ;;   # prerelease -> next
-            *)   npm publish ;;              # stable -> latest
-          esac
+        run: npm publish --tag latest
 
       - name: GitHub Release
         env:
@@ -53,7 +48,4 @@ jobs:
         run: |
           # Match the repo's release-title convention: "<package name> vX.Y.Z".
           title="$(node -p "require('./package.json').name") $GITHUB_REF_NAME"
-          case "$GITHUB_REF_NAME" in
-            *-*) gh release create "$GITHUB_REF_NAME" --title "$title" --generate-notes --prerelease ;;
-            *)   gh release create "$GITHUB_REF_NAME" --title "$title" --generate-notes ;;
-          esac
+          gh release create "$GITHUB_REF_NAME" --title "$title" --generate-notes

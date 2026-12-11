@@ -3,9 +3,15 @@
   "version": "0.51.1-1",
   "description": "Home of Sabaki's translation efforts",
   "main": "./src/index.js",
+  "files": [
+    "src",
+    "index.json"
+  ],
   "scripts": {
-    "test": "node ./ci/test.js",
+    "test": "node --test --test-timeout=60000 \"tests/*.test.js\"",
     "format": "prettier \"**/*.{js,json,md}\" --write",
+    "format-check": "prettier \"**/*.{js,json,md}\" --check",
+    "sync": "node ./ci/sync.js",
     "update-readme": "node ./ci/updateReadme.js",
     "bump": "node ./ci/bumpVersion.js"
   },
@@ -32,7 +38,6 @@
     "quoteProps": "preserve"
   },
   "devDependencies": {
-    "globby": "^16.2.1",
     "prettier": "3.9.4"
   }
 }

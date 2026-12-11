@@ -13,26 +13,27 @@ module.exports = {
     'Game Info': '棋譜情報',
     'Manage Games…': '棋譜を管理…',
     'Preferences…': '環境設定…',
-    'Quit': '終了'
+    'Quit': '終了',
   },
   'updater': {
     'Download Update': 'アップデートをダウンロード',
     'View Changelog': '更新履歴を見る',
     'Not Now': '今はしない',
-    '${appName} v${version} is available now.': p =>
+    '${appName} v${version} is available now.': (p) =>
       `${p.appName} v${p.version}が利用可能です。`,
     'OK': 'OK',
     'No updates available': 'アップデートはありません',
-    '${appName} v${version} is the latest version.': p =>
-      `${p.appName} v${p.version}は最新版です。`
+    '${appName} v${version} is the latest version.': (p) =>
+      `${p.appName} v${p.version}は最新版です。`,
   },
   'exception': {
-    '${appName} v${version}': p => `${p.appName} v${p.version}`,
-    'Something weird happened. ${appName} will shut itself down. If possible, please report this on ${appName}’s repository on GitHub.': p =>
-      [
-        `何かおかしなことが起こりました。${p.appName}はシャットダウンします。`,
-        `可能なら、GitHub上の${p.appName}のレポジトリに報告してください。`
-      ].join(' ')
+    '${appName} v${version}': (p) => `${p.appName} v${p.version}`,
+    'Something weird happened. ${appName} will shut itself down. If possible, please report this on ${appName}’s repository on GitHub.':
+      (p) =>
+        [
+          `何かおかしなことが起こりました。${p.appName}はシャットダウンします。`,
+          `可能なら、GitHub上の${p.appName}のレポジトリに報告してください。`,
+        ].join(' '),
   },
   'menu.play': {
     'Play': '対局',
@@ -43,7 +44,7 @@ module.exports = {
     'Pass': 'パス',
     'Resign': '投了',
     'Estimate': '目算',
-    'Score': '整地'
+    'Score': '整地',
   },
   'menu.edit': {
     'Edit': '編集',
@@ -70,7 +71,7 @@ module.exports = {
     'Remove Node': 'ノードを削除',
     'Remove Other Variations': '他の変化を削除',
     'Annotate': null,
-    'Add/View Comment': null
+    'Add/View Comment': null,
   },
   'menu.find': {
     'Find': '探索',
@@ -79,7 +80,7 @@ module.exports = {
     'Find Previous': '前を探索',
     'Toggle Hotspot': '付箋を切替',
     'Jump to Next Hotspot': '次の付箋に移動',
-    'Jump to Previous Hotspot': '前の付箋に移動'
+    'Jump to Previous Hotspot': '前の付箋に移動',
   },
   'menu.navigation': {
     'Navigation': 'ナビゲーション',
@@ -97,7 +98,7 @@ module.exports = {
     'Go to Move Number': '手数の局面に移動',
     'Enter a move number to go to': '移動する手数を入力してください',
     'Go to Next Game': '次の棋譜に移動',
-    'Go to Previous Game': '前の棋譜に移動'
+    'Go to Previous Game': '前の棋譜に移動',
   },
   'menu.engines': {
     'Engines': 'エンジン',
@@ -112,7 +113,7 @@ module.exports = {
       '最初にエンジンを対局者に割り当ててください。',
     '(Unnamed Engine)': '(無名のエンジン)',
     'Manage Engines…': 'エンジンを管理…',
-    'Clear Console': 'コンソールをクリア'
+    'Clear Console': 'コンソールをクリア',
   },
   'menu.tools': {
     'Tools': 'ツール',
@@ -125,7 +126,7 @@ module.exports = {
     'Flip Horizontally': '水平方向に反転',
     'Flip Vertically': '垂直方向の反転',
     'Invert Colors': '白黒反転',
-    'Reset': 'リセット'
+    'Reset': 'リセット',
   },
   'menu.view': {
     'View': '表示',
@@ -150,14 +151,14 @@ module.exports = {
     'Increase': '拡大',
     'Decrease': '縮小',
     'Reset': 'リセット',
-    'Transform Board': '碁盤を変換'
+    'Transform Board': '碁盤を変換',
   },
   'menu.help': {
     'Help': 'ヘルプ',
-    '${appName} v${version}': p => `${p.appName} v${p.version}`,
+    '${appName} v${version}': (p) => `${p.appName} v${p.version}`,
     'Check for Updates': 'アップデートを確認',
     'GitHub Repository': 'GitHubレポジトリ',
-    'Report Issue': '問題を報告'
+    'Report Issue': '問題を報告',
   },
   'menu.developer': {
     'Developer': '開発者',
@@ -168,39 +169,39 @@ module.exports = {
       '言語ファイルは基本的にJavaScriptファイルで、任意のコードを実行できます。\n\nこれは非常に危険なので信用する作者による言語ファイルだけをインストールすることを推奨します。',
     'I understand': '理解しました',
     'JavaScript Files': 'JavaScriptファイル',
-    'Unload Language File': '言語ファイルをアンインストール'
+    'Unload Language File': '言語ファイルをアンインストール',
   },
   'menu.macos': {
-    'Text': 'テキスト'
+    'Text': 'テキスト',
   },
   'App': {
     'Press Esc to exit full screen mode':
       'フルスクリーンモードを抜けるにはEscを押してください',
     'Press Alt to show menu bar':
-      'メニューバーを表示するにはAltを押してください'
+      'メニューバーを表示するにはAltを押してください',
   },
   'ContentDisplay': {
-    'Jump to Move Number': '手数の局面に移動'
+    'Jump to Move Number': '手数の局面に移動',
   },
   'dialog': {
-    'OK': 'OK'
+    'OK': 'OK',
   },
   'EngineSyncer': {
     'GTP engines don’t support invalid board positions.':
       'GTPエンジンは無効な局面をサポートしません。',
-    'GTP engines only support board sizes that don’t exceed ${length}.': p =>
+    'GTP engines only support board sizes that don’t exceed ${length}.': (p) =>
       `GTPエンジンは${p.length}を超えない碁盤サイズのみをサポートします。`,
     'Current board arrangement can’t be recreated on the GTP engine.':
       '現在の配置はGTPエンジン上で再生成できません。',
     'GTP engine can’t be synced to current state.':
-      'GTPエンジンは現在の状態に同期できません。'
+      'GTPエンジンは現在の状態に同期できません。',
   },
   'gtplogger': {
     'You have an invalid log folder for GTP console logging in your settings.\n\nPlease make sure the log directory is valid and writable, or disable GTP console logging.':
-      'GTPコンソールログのログフォルダーの設定が無効です。\n\nログフォルダーが有効で書き込み可能であることを確認してください。もしくはGTPコンソールログをオフにしてください。'
+      'GTPコンソールログのログフォルダーの設定が無効です。\n\nログフォルダーが有効で書き込み可能であることを確認してください。もしくはGTPコンソールログをオフにしてください。',
   },
   'sabaki.window': {
-    'Game ${gameNumber}': p => `第${p.gameNumber}棋譜`
+    'Game ${gameNumber}': (p) => `第${p.gameNumber}棋譜`,
   },
   'sabaki.file': {
     'All Files': 'すべてのファイル',
@@ -210,13 +211,14 @@ module.exports = {
     'Save': '保存',
     'Don’t Save': '保存しない',
     'Cancel': 'キャンセル',
-    'This file has been changed outside of ${appName}.\nDo you want to reload the file? Your changes will be lost.': p =>
-      [
-        `このファイルは${p.appName}以外で変更されました。`,
-        'ファイルを再読み込みしますか？その場合アプリでされた変更は失われます。'
-      ].join('\n'),
+    'This file has been changed outside of ${appName}.\nDo you want to reload the file? Your changes will be lost.':
+      (p) =>
+        [
+          `このファイルは${p.appName}以外で変更されました。`,
+          'ファイルを再読み込みしますか？その場合アプリでされた変更は失われます。',
+        ].join('\n'),
     'Reload': '再読み込み',
-    'Don’t Reload': '再読み込みしない'
+    'Don’t Reload': '再読み込みしない',
   },
   'sabaki.play': {
     'Edit Label': 'ラベルを編集',
@@ -226,17 +228,17 @@ module.exports = {
     'Play Anyway': 'とにかく着手',
     'Don’t Play': '着手しない',
     'You are about to play a suicide move.\nThis is invalid in some rulesets.':
-      '自殺手を着手しようとしています。\nこれはいくつかのルールでは無効です。'
+      '自殺手を着手しようとしています。\nこれはいくつかのルールでは無効です。',
   },
   'sabaki.engine': {
     'Connection Failed': '接続失敗',
-    '${engine} has failed to generate a move.': p =>
+    '${engine} has failed to generate a move.': (p) =>
       `${p.engine}は着手の生成に失敗しました。`,
-    '${engine} has resigned.': p => `${p.engine}が投了しました。`,
+    '${engine} has resigned.': (p) => `${p.engine}が投了しました。`,
     'Please attach one or more engines first.':
       '最初にエンジンを接続してください。',
     'The selected engine does not support analysis.':
-      '接続したエンジンは解析をサポートしていません。'
+      '接続したエンジンは解析をサポートしていません。',
   },
   'sabaki.node': {
     'Do you really want to remove this node?': 'このノードを削除しますか？',
@@ -244,7 +246,7 @@ module.exports = {
     'Cancel': 'キャンセル',
     'Do you really want to remove all other variations?':
       '他の変化をすべて削除しますか？',
-    'Remove Variations': '変化を削除'
+    'Remove Variations': '変化を削除',
   },
   'menu.comment': {
     'Clear Annotations': '注釈をクリア',
@@ -256,12 +258,12 @@ module.exports = {
     'Interesting Move': '面白い手',
     'Doubtful Move': '怪しい手',
     'Bad Move': '悪手',
-    'Hotspot': '付箋'
+    'Hotspot': '付箋',
   },
   'menu.variation': {
     'Add Variation': '変化を追加',
     'The root node cannot have sibling nodes.':
-      'ルートノードは兄弟ノードを持てません。'
+      'ルートノードは兄弟ノードを持てません。',
   },
   'menu.engineAction': {
     'Start': '開始',
@@ -272,10 +274,10 @@ module.exports = {
     'Set as Analyzer': '解析器に指定',
     'Set as Black Player': '黒番に指定',
     'Set as White Player': '白番に指定',
-    'Go to Engine': 'エンジンに移動'
+    'Go to Engine': 'エンジンに移動',
   },
   'AutoplayBar': {
-    'sec per move': '秒/着手'
+    'sec per move': '秒/着手',
   },
   'EditBar': {
     'Stone Tool': '着手ツール',
@@ -286,16 +288,16 @@ module.exports = {
     'Line Tool': '直線ツール',
     'Arrow Tool': '矢印ツール',
     'Label Tool': 'ラベルツール',
-    'Number Tool': '数字ツール'
+    'Number Tool': '数字ツール',
   },
   'FindBar': {
     'Find': '検索',
     'Next': '次へ',
-    'Previous': '前へ'
+    'Previous': '前へ',
   },
   'GuessBar': {
     'Click on the board to guess the next move.':
-      '次の手を予想するには碁盤をクリックしてください。'
+      '次の手を予想するには碁盤をクリックしてください。',
   },
   'PlayBar': {
     'Pass': 'パス',
@@ -311,20 +313,20 @@ module.exports = {
     'Change Player': '手番を交代',
     'White to play': '白で着手',
     'Black to play': '黒で着手',
-    'White': '白'
+    'White': '白',
   },
   'ScoringBar': {
     'Details': '詳細',
     'Draw': '表示',
     'Please select dead stones.': '死に石を選択してください。',
-    'Toggle group status.': '石の状態を切替。'
+    'Toggle group status.': '石の状態を切替。',
   },
   'AdvancedPropertiesDrawer': {
     'Remove': '削除',
     'Enter property name': 'プロパティ名を入力してください',
     'This property has been blocked.': 'このプロパティはブロックされています。',
     'Add': '追加',
-    'Close': '閉じる'
+    'Close': '閉じる',
   },
   'CleanMarkupDrawer': {
     'From Current Position': '現局面から',
@@ -342,7 +344,7 @@ module.exports = {
     'Hotspots markers': '付箋マーカー',
     'Winrate data': '勝率データ',
     'Remove': '削除',
-    'Close': '閉じる'
+    'Close': '閉じる',
   },
   'GameChooserDrawer': {
     'Black': '黒',
@@ -372,7 +374,7 @@ module.exports = {
     'Filter': 'フィルタ',
     'Add': '追加',
     'Sort By': '並び替え',
-    'Close': '閉じる'
+    'Close': '閉じる',
   },
   'InfoDrawer': {
     'Manual': 'マニュアル',
@@ -396,13 +398,14 @@ module.exports = {
     'Komi': 'コミ',
     'Handicap': '置き碁',
     'No stones': '置き石なし',
-    '${stones} stones': p => `${p.stones} 子`,
+    '${stones} stones': (p) => `${p.stones} 子`,
     'Board Size': '碁盤サイズ',
     'OK': 'OK',
-    'Cancel': 'キャンセル'
+    'Cancel': 'キャンセル',
   },
   'PreferencesDrawer': {
-    'Please restart ${appName} to apply your language setting.': p => `言語設定を反映するために ${p.appName} を再起動してください。`,
+    'Please restart ${appName} to apply your language setting.': (p) =>
+      `言語設定を反映するために ${p.appName} を再起動してください。`,
     'Enable hardware acceleration if possible':
       '可能ならハードウェアアクセラレーションを有効にする',
     'Check for updates at startup': '起動時にアップデートを確認',
@@ -448,7 +451,7 @@ module.exports = {
     'Default': 'デフォルト',
     'Install Theme…': 'テーマをインストール…',
     'Get more themes…': 'さらにテーマを取得…',
-    'by ${author}': p => `${p.author}作`,
+    'by ${author}': (p) => `${p.author}作`,
     'Homepage': 'ホームページ',
     'All Files': 'すべてのファイル',
     'Remove': '削除',
@@ -462,7 +465,7 @@ module.exports = {
     'Engines': 'エンジン',
     'Close': '閉じる',
     /* unused */ 'Instantly play out analysis variations on board':
-      '碁盤上で解析変化を即プレイアウト'
+      '碁盤上で解析変化を即プレイアウト',
   },
   'ScoreDrawer': {
     'Black': '黒',
@@ -477,11 +480,11 @@ module.exports = {
     'Total': '計',
     'Result:': '結果:',
     'Update Result': '結果を更新',
-    'Close': '閉じる'
+    'Close': '閉じる',
   },
   'CommentBox': {
-    'Result: ${result}': p => `結果: ${p.result}`,
-    '${a}-${b} Point': p => `${p.a}-${p.b} 目`,
+    'Result: ${result}': (p) => `結果: ${p.result}`,
+    '${a}-${b} Point': (p) => `${p.a}-${p.b} 目`,
     'View article on Sensei’s Library': 'Sensei’s Libraryの記事を見る',
     'Bad move': '悪手',
     'Very bad move': '大悪手',
@@ -501,7 +504,7 @@ module.exports = {
     'Very unclear position': '全くはっきりしない',
     'Edit': '編集',
     'Title': '表題',
-    'Comment': 'コメント'
+    'Comment': 'コメント',
   },
   'PeerList': {
     'Running': '動作中',
@@ -511,20 +514,20 @@ module.exports = {
     'Plays as White': '白を持つ',
     'Attach Engine…': 'エンジンを接続…',
     'Start Engine vs. Engine Game': 'エンジン対エンジン対局を開始',
-    'Stop Engine vs. Engine Game': 'エンジン対エンジン対局を停止'
+    'Stop Engine vs. Engine Game': 'エンジン対エンジン対局を停止',
   },
   'WinrateGraph': {
     'Black': '黒',
     'White': '白',
     'Black Winrate:': '黒の勝率:',
-    'White Winrate:': '白の勝率:'
+    'White Winrate:': '白の勝率:',
   },
   'fileformats': {
     'Tygem GIB': '東洋囲碁GIB',
     'Game Records': 'Game Records',
     'wBaduk NGF': '幽玄の間 NGF',
     'Smart Game Format': 'SGFファイル (Smart Game Format)',
-    'PandaNET UGF': 'パンダネット UGF'
+    'PandaNET UGF': 'パンダネット UGF',
   },
   'boardmatcher': {
     'Low Chinese Opening': '低い中国流',
@@ -584,6 +587,6 @@ module.exports = {
     'Fill': 'ツギ',
     'Connect': '連絡',
     'Tengen': '天元',
-    'Hoshi': '星'
-  }
+    'Hoshi': '星',
+  },
 }

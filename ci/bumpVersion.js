@@ -1,11 +1,20 @@
+// Releases of this package are numbered `<Sabaki version>-<n>`. This moves on
+// to the next n; `npm run sync` starts a new Sabaki version at 0.
+
 const {spawnSync} = require('child_process')
-const {resolve} = require('path')
 const pkg = require('../package.json')
 
-let version = pkg.version.split('-')
-version[1] = +version[1] + 1
+let [sabakiVersion, n] = pkg.version.split('-')
 
-spawnSync(process.platform === 'win32' ? 'npm.cmd' : 'npm', [
-  'version',
-  version.join('-')
-])
+if (!/^\d+$/.test(n || '')) {
+  console.error(`Don't know how to bump ${pkg.version}`)
+  process.exit(1)
+}
+
+let result = spawnSync(
+  process.platform === 'win32' ? 'npm.cmd' : 'npm',
+  ['version', `${sabakiVersion}-${+n + 1}`],
+  {stdio: 'inherit', shell: process.platform === 'win32'},
+)
+
+process.exit(result.status == null ? 1 : result.status)

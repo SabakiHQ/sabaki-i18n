@@ -13,26 +13,27 @@ module.exports = {
     'Game Info': 'Oyun &Bilgisi',
     'Manage Games…': 'Oyun&ları Yönet…',
     'Preferences…': '&Tercihler…',
-    'Quit': null
+    'Quit': null,
   },
   'updater': {
     'Download Update': 'Güncellemeyi İndir',
     'View Changelog': 'Değişiklikleri Görüntüle',
     'Not Now': 'Şimdi Değil',
-    '${appName} v${version} is available now.': p =>
+    '${appName} v${version} is available now.': (p) =>
       `${p.appName} v${p.version} zaten yüklü`,
     'OK': 'Tamam',
     'No updates available': 'Güncelleme mevcut değil',
-    '${appName} v${version} is the latest version.': p =>
-      `${p.appName} v${p.version} en son sürüm.`
+    '${appName} v${version} is the latest version.': (p) =>
+      `${p.appName} v${p.version} en son sürüm.`,
   },
   'exception': {
-    '${appName} v${version}': p => `${p.appName} v${p.version}`,
-    'Something weird happened. ${appName} will shut itself down. If possible, please report this on ${appName}’s repository on GitHub.': p =>
-      [
-        `Garip bir şey oldu. ${p.appName} kendini kapatacak.`,
-        `Eğer mümkünse, lütfen bunu GitHub’da ${p.appName} deposunda bildirin.`
-      ].join(' ')
+    '${appName} v${version}': (p) => `${p.appName} v${p.version}`,
+    'Something weird happened. ${appName} will shut itself down. If possible, please report this on ${appName}’s repository on GitHub.':
+      (p) =>
+        [
+          `Garip bir şey oldu. ${p.appName} kendini kapatacak.`,
+          `Eğer mümkünse, lütfen bunu GitHub’da ${p.appName} deposunda bildirin.`,
+        ].join(' '),
   },
   'menu.play': {
     'Play': 'Oyna',
@@ -42,7 +43,7 @@ module.exports = {
     'Pass': 'Pas',
     'Resign': 'Terk',
     'Estimate': 'Tahmin',
-    'Score': 'Skor'
+    'Score': 'Skor',
   },
   'menu.edit': {
     'Edit': 'Düzenle',
@@ -69,7 +70,7 @@ module.exports = {
     'Remove Node': 'Düğümü Kaldır',
     'Remove Other Variations': 'Diğer Varyasyonları Sil',
     'Annotate': null,
-    'Add/View Comment': null
+    'Add/View Comment': null,
   },
   'menu.find': {
     'Find': 'Bul',
@@ -78,7 +79,7 @@ module.exports = {
     'Find Previous': 'Öncekini Bul',
     'Toggle Hotspot': 'Önemli Nokta Geçişi',
     'Jump to Next Hotspot': 'Sonraki Önemli Noktaya Atla',
-    'Jump to Previous Hotspot': 'Önceki Önemli Noktaya Atla'
+    'Jump to Previous Hotspot': 'Önceki Önemli Noktaya Atla',
   },
   'menu.navigation': {
     'Navigation': 'Navigasyon',
@@ -96,7 +97,7 @@ module.exports = {
     'Go to Move Number': 'Hamle Numarasına Git',
     'Enter a move number to go to': 'Gitmek için bir hamle numarası girin',
     'Go to Next Game': 'Sonraki Oyuna Git',
-    'Go to Previous Game': 'Önceki Oyuna Git'
+    'Go to Previous Game': 'Önceki Oyuna Git',
   },
   'menu.engines': {
     'Engines': 'Motorlar',
@@ -111,7 +112,7 @@ module.exports = {
       'Lütfen önce oyuncuyla bir motoru ilişkilendirin.',
     '(Unnamed Engine)': '(İsimsiz Motor)',
     'Manage Engines…': 'Motorları Yönet…',
-    'Clear Console': 'Komut Satırını Temizle'
+    'Clear Console': 'Komut Satırını Temizle',
   },
   'menu.tools': {
     'Tools': 'Araçlar',
@@ -124,7 +125,7 @@ module.exports = {
     'Flip Horizontally': 'Yatay Olarak Çevir',
     'Flip Vertically': 'Dikey Olarak Çevir',
     'Invert Colors': 'Renkleri Değiştir',
-    'Reset': 'Sıfırla'
+    'Reset': 'Sıfırla',
   },
   'menu.view': {
     'View': 'Görüntüle',
@@ -149,14 +150,14 @@ module.exports = {
     'Increase': 'Arttır',
     'Decrease': 'Düşür',
     'Reset': 'Sıfırla',
-    'Transform Board': 'Tahtayı Dönüştür'
+    'Transform Board': 'Tahtayı Dönüştür',
   },
   'menu.help': {
     'Help': 'Yardım',
-    '${appName} v${version}': p => `${p.appName} v${p.version}`,
+    '${appName} v${version}': (p) => `${p.appName} v${p.version}`,
     'Check for Updates': 'Güncellemeleri Kontrol Et',
     'GitHub Repository': 'GitHub Deposu',
-    'Report Issue': 'Sorun Bildir'
+    'Report Issue': 'Sorun Bildir',
   },
   'menu.developer': {
     'Developer': 'Geliştirici',
@@ -167,38 +168,38 @@ module.exports = {
       'Dil dosyası basitçe bir JavaScript dosyasıdır ve bilgisayarınızda keyfi kodlar çalıştırmak için kullanılabilir.\n\nÇok tehlikeli olabilir, bu yüzden yalnızca güvendiğiniz kaynaklardan aldığınız dil dosyalarını yüklemeniz önerilir.',
     'I understand': 'Anladım',
     'JavaScript Files': 'JavaScript Dosyaları',
-    'Unload Language File': 'Yüklenen Dil Dosyasını Kaldır'
+    'Unload Language File': 'Yüklenen Dil Dosyasını Kaldır',
   },
   'menu.macos': {
-    'Text': 'Metin'
+    'Text': 'Metin',
   },
   'App': {
     'Press Esc to exit full screen mode':
       'Tam Ekran modundan çıkmak için Esc tuşuna basın',
-    'Press Alt to show menu bar': 'Menü barını göstermek için Alt tuşuna basın'
+    'Press Alt to show menu bar': 'Menü barını göstermek için Alt tuşuna basın',
   },
   'ContentDisplay': {
-    'Jump to Move Number': 'Hamle Numarasına Atla'
+    'Jump to Move Number': 'Hamle Numarasına Atla',
   },
   'dialog': {
-    'OK': 'Tamam'
+    'OK': 'Tamam',
   },
   'EngineSyncer': {
     'GTP engines don’t support invalid board positions.':
       'GTP motorları geçersiz tahta pozisyonlarını desteklemez',
-    'GTP engines only support board sizes that don’t exceed ${length}.': p =>
+    'GTP engines only support board sizes that don’t exceed ${length}.': (p) =>
       `GTP motorları yalnızca ${p.length} boyutlarını aşmayan tahta ölçülerini destekler.`,
     'Current board arrangement can’t be recreated on the GTP engine.':
       'Mevcut tahta düzenlemesi GTP motorunda yeniden oluşturulamaz.',
     'GTP engine can’t be synced to current state.':
-      'GTP motoru mevcut durumla senkronize edilemez.'
+      'GTP motoru mevcut durumla senkronize edilemez.',
   },
   'gtplogger': {
     'You have an invalid log folder for GTP console logging in your settings.\n\nPlease make sure the log directory is valid and writable, or disable GTP console logging.':
-      'GTP komut loglaması için ayarlarınızda geçersiz bir dizin mevcut.\n\nLütfen loglama dizininin geçerli ve yazılabilir olduğundan emin olun, ya da GTP konsol loglamasını devre dışı bırakın.'
+      'GTP komut loglaması için ayarlarınızda geçersiz bir dizin mevcut.\n\nLütfen loglama dizininin geçerli ve yazılabilir olduğundan emin olun, ya da GTP konsol loglamasını devre dışı bırakın.',
   },
   'sabaki.window': {
-    'Game ${gameNumber}': p => `Oyun ${p.gameNumber}`
+    'Game ${gameNumber}': (p) => `Oyun ${p.gameNumber}`,
   },
   'sabaki.file': {
     'All Files': 'Tüm Dosyalar',
@@ -208,13 +209,14 @@ module.exports = {
     'Save': 'Kaydet',
     'Don’t Save': 'Kaydetme',
     'Cancel': 'İptal',
-    'This file has been changed outside of ${appName}.\nDo you want to reload the file? Your changes will be lost.': p =>
-      [
-        `Bu dosya ${p.appName} dışında değiştirildi.`,
-        'Dosyayı tekrar yüklemek ister misiniz? Değişiklikleriniz kaybolacaktır.'
-      ].join('\n'),
+    'This file has been changed outside of ${appName}.\nDo you want to reload the file? Your changes will be lost.':
+      (p) =>
+        [
+          `Bu dosya ${p.appName} dışında değiştirildi.`,
+          'Dosyayı tekrar yüklemek ister misiniz? Değişiklikleriniz kaybolacaktır.',
+        ].join('\n'),
     'Reload': 'Tekrar Yükle',
-    'Don’t Reload': 'Tekrar Yükleme'
+    'Don’t Reload': 'Tekrar Yükleme',
   },
   'sabaki.play': {
     'Edit Label': 'Başlığı Düzenle',
@@ -224,17 +226,17 @@ module.exports = {
     'Play Anyway': 'Yine de oyna',
     'Don’t Play': 'Oynama',
     'You are about to play a suicide move.\nThis is invalid in some rulesets.':
-      'Bir intihar hamlesi oynamaktasınız.\nBu bazı kural setlerinde geçersizdir.'
+      'Bir intihar hamlesi oynamaktasınız.\nBu bazı kural setlerinde geçersizdir.',
   },
   'sabaki.engine': {
     'Connection Failed': 'Bağlantı Başarısız Oldu',
-    '${engine} has failed to generate a move.': p =>
+    '${engine} has failed to generate a move.': (p) =>
       `${p.engine} hamle yapmakta başarısız oldu.`,
-    '${engine} has resigned.': p => `${p.engine}  terk etti.`,
+    '${engine} has resigned.': (p) => `${p.engine}  terk etti.`,
     'Please attach one or more engines first.':
       'Lütfen bir ya da daha fazla motor ilişkilendirin.',
     'The selected engine does not support analysis.':
-      'Seçilen motor analizi desteklemiyor'
+      'Seçilen motor analizi desteklemiyor',
   },
   'sabaki.node': {
     'Do you really want to remove this node?':
@@ -243,7 +245,7 @@ module.exports = {
     'Cancel': 'İptal',
     'Do you really want to remove all other variations?':
       'Gerçekten diğer tüm varyasyonları silmek istiyor musunuz?',
-    'Remove Variations': 'Varyasyonları Sil'
+    'Remove Variations': 'Varyasyonları Sil',
   },
   'menu.comment': {
     'Clear Annotations': 'Notları Sil',
@@ -255,12 +257,12 @@ module.exports = {
     'Interesting Move': 'İlginç Hamle',
     'Doubtful Move': 'Şüpheli Hamle',
     'Bad Move': 'Kötü Hamle',
-    'Hotspot': 'Önemli Nokta'
+    'Hotspot': 'Önemli Nokta',
   },
   'menu.variation': {
     'Add Variation': 'Varyasyon Ekle',
     'The root node cannot have sibling nodes.':
-      'Kök düğümün kardeş düğümleri olamaz'
+      'Kök düğümün kardeş düğümleri olamaz',
   },
   'menu.engineAction': {
     'Start': 'Başlat',
@@ -271,10 +273,10 @@ module.exports = {
     'Set as Analyzer': 'Analizci Olarak Ayarla',
     'Set as Black Player': 'Siyah Oyuncu Olarak Ayarla',
     'Set as White Player': 'Beyaz Oyuncu Olarak Ayarla',
-    'Go to Engine': 'Motora Git'
+    'Go to Engine': 'Motora Git',
   },
   'AutoplayBar': {
-    'sec per move': 'hamle başına saniye'
+    'sec per move': 'hamle başına saniye',
   },
   'EditBar': {
     'Stone Tool': 'Taş Aracı',
@@ -285,16 +287,16 @@ module.exports = {
     'Line Tool': 'Çizgi Aracı',
     'Arrow Tool': 'Ok Aracı',
     'Label Tool': 'Harf Aracı',
-    'Number Tool': 'Sayı Aracı'
+    'Number Tool': 'Sayı Aracı',
   },
   'FindBar': {
     'Find': 'Bul',
     'Next': 'Sonraki',
-    'Previous': 'Önceki'
+    'Previous': 'Önceki',
   },
   'GuessBar': {
     'Click on the board to guess the next move.':
-      'Sonraki hamleyi tahmin etmek için tahta üzerine tıklayın'
+      'Sonraki hamleyi tahmin etmek için tahta üzerine tıklayın',
   },
   'PlayBar': {
     'Pass': 'Pas',
@@ -310,20 +312,20 @@ module.exports = {
     'Change Player': 'Oyuncuyu Değiştir',
     'White to play': 'Beyaz Oynar',
     'Black to play': 'Siyah Oynar',
-    'White': 'Beyaz'
+    'White': 'Beyaz',
   },
   'ScoringBar': {
     'Details': 'Detay',
     'Draw': 'Berabere',
     'Please select dead stones.': 'Lütfen ölü taşları seçin.',
-    'Toggle group status.': 'Grup statüsü geçişi.'
+    'Toggle group status.': 'Grup statüsü geçişi.',
   },
   'AdvancedPropertiesDrawer': {
     'Remove': 'Sil',
     'Enter property name': 'Özellik ismi gir',
     'This property has been blocked.': 'Bu özellik devre dışı',
     'Add': 'Ekle',
-    'Close': 'Kapat'
+    'Close': 'Kapat',
   },
   'CleanMarkupDrawer': {
     'From Current Position': 'Mevcut Pozisyondan',
@@ -341,7 +343,7 @@ module.exports = {
     'Hotspots markers': 'Önemli Nokta işaretçileri',
     'Winrate data': 'Kazanma Oranı verisi',
     'Remove': 'Sil',
-    'Close': 'Kapat'
+    'Close': 'Kapat',
   },
   'GameChooserDrawer': {
     'Black': 'Siyah',
@@ -371,7 +373,7 @@ module.exports = {
     'Filter': 'Filtre',
     'Add': 'Ekle',
     'Sort By': 'Sırala',
-    'Close': 'Kapat'
+    'Close': 'Kapat',
   },
   'InfoDrawer': {
     'Manual': 'Manuel',
@@ -395,13 +397,13 @@ module.exports = {
     'Komi': 'Komi',
     'Handicap': 'Handikap',
     'No stones': 'Yok',
-    '${stones} stones': p => `${p.stones} taş`,
+    '${stones} stones': (p) => `${p.stones} taş`,
     'Board Size': 'Tahta Boyutu',
     'OK': 'Tamam',
-    'Cancel': 'İptal'
+    'Cancel': 'İptal',
   },
   'PreferencesDrawer': {
-    'Please restart ${appName} to apply your language setting.': p =>
+    'Please restart ${appName} to apply your language setting.': (p) =>
       `Dil ayarlarının etkin olması için ${p.appName} yeniden başlatılmalı.`,
     'Enable hardware acceleration if possible':
       'Kullanılabiliyorsa donanım ivmelendirmesini etkinleştir',
@@ -449,7 +451,7 @@ module.exports = {
     'Default': 'Varsayılan',
     'Install Theme…': 'Tema Yükle…',
     'Get more themes…': 'Daha fazla tema…',
-    'by ${author}': p => `by ${p.author}`,
+    'by ${author}': (p) => `by ${p.author}`,
     'Homepage': 'Ana sayfa',
     'All Files': 'Tüm Dosyalar',
     'Remove': 'Sil',
@@ -461,7 +463,7 @@ module.exports = {
     'General': 'Genel',
     'Themes': 'Temalar',
     'Engines': 'Motorlar',
-    'Close': 'Kapat'
+    'Close': 'Kapat',
   },
   'ScoreDrawer': {
     'Black': 'Siyah',
@@ -476,11 +478,11 @@ module.exports = {
     'Total': 'Toplam',
     'Result:': 'Sonuç:',
     'Update Result': 'Sonucu Güncelle',
-    'Close': 'Kapat'
+    'Close': 'Kapat',
   },
   'CommentBox': {
-    'Result: ${result}': p => `Sonuç: ${p.result}`,
-    '${a}-${b} Point': p => `${p.a}-${p.b} Nokta`,
+    'Result: ${result}': (p) => `Sonuç: ${p.result}`,
+    '${a}-${b} Point': (p) => `${p.a}-${p.b} Nokta`,
     'View article on Sensei’s Library':
       'Sensei’s Library’de makaleyi görüntüle',
     'Bad move': 'Kötü hamle',
@@ -501,7 +503,7 @@ module.exports = {
     'Very unclear position': 'Çok belirsiz pozisyon',
     'Edit': 'Düzenle',
     'Title': 'Başlık',
-    'Comment': 'Yorum'
+    'Comment': 'Yorum',
   },
   'PeerList': {
     'Running': 'Çalışıyor',
@@ -511,20 +513,20 @@ module.exports = {
     'Plays as White': 'Beyaz olarak Oyna',
     'Attach Engine…': 'Motoru İlişkilendir…',
     'Start Engine vs. Engine Game': 'Motor vs. Motor Oyunu Başlat',
-    'Stop Engine vs. Engine Game': 'Motor vs. Motor Oyunu Durdur'
+    'Stop Engine vs. Engine Game': 'Motor vs. Motor Oyunu Durdur',
   },
   'WinrateGraph': {
     'Black': 'Siyah',
     'White': 'Beyaz',
     'Black Winrate:': 'Siyah Kazanma Oranı:',
-    'White Winrate:': 'Beyaz Kazanma Oranı:'
+    'White Winrate:': 'Beyaz Kazanma Oranı:',
   },
   'fileformats': {
     'Tygem GIB': 'Tygem GIB',
     'Game Records': 'Oyun Kayıtları',
     'wBaduk NGF': 'wBaduk NGF',
     'Smart Game Format': 'SGF',
-    'PandaNET UGF': null
+    'PandaNET UGF': null,
   },
   'boardmatcher': {
     'Low Chinese Opening': 'Alçak Çin Açılışı',
@@ -584,6 +586,6 @@ module.exports = {
     'Fill': 'Doldur',
     'Connect': 'Bağlan',
     'Tengen': 'Tengen',
-    'Hoshi': 'Hoshi'
-  }
+    'Hoshi': 'Hoshi',
+  },
 }
