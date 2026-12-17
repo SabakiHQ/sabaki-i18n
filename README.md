@@ -15,7 +15,7 @@ Home of Sabaki's translation efforts.
 | 한국어 (Korean)                             | `ko.i18n.js`      | 90%      |
 | Português Brasileiro (Brazilian Portuguese) | `pt-br.i18n.js`   | 92%      |
 | русский (Russian)                           | `ru.i18n.js`      | 94%      |
-| Türkçe (Turkish)                            | `tr.i18n.js`      | 92%      |
+| Türkçe (Turkish)                            | `tr.i18n.js`      | 100%     |
 | 简体中文 (Simplified Chinese)               | `zh-Hans.i18n.js` | 94%      |
 | 繁體中文 (Traditional Chinese)              | `zh-Hant.i18n.js` | 94%      |
 
